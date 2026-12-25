@@ -13,12 +13,12 @@
 <h1 align="center">中州韻輸入法粵語拼音方案</h1>
 
 <p align="center">
+  <a href="https://creativecommons.org/licenses/by/4.0/"><img src="https://img.shields.io/badge/%E6%8E%88%E6%AC%8A-CC_BY_4.0-0969da?style=flat&labelColor=12151C" alt="License: CC BY 4.0" height="24"/></a>
   <a href="https://github.com/rime/rime-cantonese/releases"><img src="https://img.shields.io/github/v/release/rime/rime-cantonese?style=flat&label=%E7%A9%A9%E5%AE%9A%E7%89%88%E6%9C%AC&labelColor=12151C&color=0969da" alt="Release" height="24"/></a>
   <a href="https://github.com/rime/rime-cantonese/actions/workflows/deploy-test.yml"><img src="https://img.shields.io/github/actions/workflow/status/rime/rime-cantonese/deploy-test.yml?style=flat&label=%E7%B7%A8%E8%AD%AF%E6%B8%AC%E8%A9%A6&labelColor=12151C&logo=github&logoColor=white" alt="編譯測試" height="24"/></a>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/divider-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/divider-light.svg"/><img src="./assets/badges/divider-light.svg" alt="" height="24"/></picture>
-  <a href="https://www.jyutping.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/jyutping-zh-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/jyutping-zh-light.svg"/><img src="./assets/badges/jyutping-zh-light.svg" alt="粵拼 Jyutping" height="24"/></picture></a>
+  <a href="https://jyutping.org/jyutping/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/jyutping-zh-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/jyutping-zh-light.svg"/><img src="./assets/badges/jyutping-zh-light.svg" alt="粵拼標準參考" height="24"/></picture></a>
   <a href="https://t.me/rime_cantonese"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/telegram-zh-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/telegram-zh-light.svg"/><img src="./assets/badges/telegram-zh-light.svg" alt="Telegram 交流組" height="24"/></picture></a>
-  <a href="https://github.com/rime/rime-cantonese/issues"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/contribute-zh-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/contribute-zh-light.svg"/><img src="./assets/badges/contribute-zh-light.svg" alt="參與貢獻" height="24"/></picture></a>
 </p>
 
 <p align="center">

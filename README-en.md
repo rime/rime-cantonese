@@ -13,12 +13,12 @@
 <h1 align="center">Rime IME Cantonese Input Schema(Jyutping)</h1>
 
 <p align="center">
+  <a href="https://creativecommons.org/licenses/by/4.0/"><img src="https://img.shields.io/badge/License-CC_BY_4.0-0969da?style=flat&labelColor=12151C" alt="License: CC BY 4.0" height="24"/></a>
   <a href="https://github.com/rime/rime-cantonese/releases"><img src="https://img.shields.io/github/v/release/rime/rime-cantonese?style=flat&label=Release&labelColor=12151C&color=0969da" alt="Release" height="24"/></a>
   <a href="https://github.com/rime/rime-cantonese/actions/workflows/deploy-test.yml"><img src="https://img.shields.io/github/actions/workflow/status/rime/rime-cantonese/deploy-test.yml?style=flat&label=Build&labelColor=12151C&logo=github&logoColor=white" alt="Build Status" height="24"/></a>
   <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/divider-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/divider-light.svg"/><img src="./assets/badges/divider-light.svg" alt="" height="24"/></picture>
-  <a href="https://www.jyutping.org/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/jyutping-en-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/jyutping-en-light.svg"/><img src="./assets/badges/jyutping-en-light.svg" alt="Jyutping" height="24"/></picture></a>
+  <a href="https://jyutping.org/en/jyutping/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/jyutping-en-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/jyutping-en-light.svg"/><img src="./assets/badges/jyutping-en-light.svg" alt="Jyutping Standard" height="24"/></picture></a>
   <a href="https://t.me/rime_cantonese"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/telegram-en-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/telegram-en-light.svg"/><img src="./assets/badges/telegram-en-light.svg" alt="Telegram Group" height="24"/></picture></a>
-  <a href="https://github.com/rime/rime-cantonese/issues"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/contribute-en-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/contribute-en-light.svg"/><img src="./assets/badges/contribute-en-light.svg" alt="Contribute" height="24"/></picture></a>
 </p>
 
 <p align="center">
