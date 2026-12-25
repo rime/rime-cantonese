@@ -51,10 +51,10 @@ switches:
     states: [ 冇 Emoji, 有 Emoji ]
   - name: prediction
     states: [ 關閉聯想詞, 開啓聯想詞 ]
-    # 將下面箭嘴指住嘅數字改成 0，預設關閉聯想詞
-    # Change the number indicated by the arrow below to 0 to turn off prediction by default
+    # 將下面箭嘴指住嘅數字改成 1，預設開啓聯想詞
+    # Change the number indicated by the arrow below to 1 to turn on prediction by default
     # 或刪除下行以記住用户設定 Or remove the following line to remember user setting
-    reset: 1  # <-- 此數字 this number
+    reset: 0  # <-- 此數字 this number
 
 engine:
   processors:
