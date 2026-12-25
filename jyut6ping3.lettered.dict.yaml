@@ -22,7 +22,7 @@
 
 ---
 name: jyut6ping3.lettered
-version: "2021.09.05"
+version: "2026.12.25"
 sort: by_weight
 use_preset_vocabulary: true
 ...
@@ -54,6 +54,7 @@ use_preset_vocabulary: true
 777	cat1 cat1 cat1
 7-11	cat1 sap6 jat1
 88牌	baat3 baat3 paai4
+9up	gau1 ap1
 9upper	gau1 ap1 paa4
 97	gau2 cat1
 argue	aa1 giu4
@@ -219,7 +220,8 @@ camtrulia	gaam6 cou1 li4 jaa4
 coolie	gu1 lei1
 counter	kaan1 taa2
 com	kam1
-common-sense	kam1 man1
+common	kam1 man1
+common-sense	kam1 man1 sen1 si2
 comment	kam1 men4
 camtrulia	kam6 cou1 li4 jaa4
 command	kam6 maan1
@@ -483,7 +485,7 @@ hack	hek1
 hacker	hek1 kaa2
 ham	hem1
 hang機	heng1 gei1
-Hap唔Happy呀	hep1 m4 hep1 pi2
+Hap唔Happy	hep1 m4 hep1 pi2
 Hap唔Happy呀	hep1 m4 hep1 pi2 aa3
 Happy	hep1 pi2
 happy	hep1 pi2
@@ -1233,7 +1235,6 @@ zip	zip4
 淋bat-bat	nam4 bet6 bet6
 女keeper	neoi2 ki1 paa2
 呃like	ngaak1 lai1
-啱feel	ngaam1 feel
 啱feel	ngaam1 fiu1
 啱key	ngaam1 ki1
 啱channel	ngaam1 cen1 nou4

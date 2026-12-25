@@ -7,14 +7,20 @@ on:
     paths:
       - '*.yaml'  # root directory only
       - '*.txt'
+      - '*.db'
+      - 'recipe.toml'
       - 'opencc/**'
+      - '.ci/**'
   pull_request:
     branches:
       - main
     paths:
       - '*.yaml'
       - '*.txt'
+      - '*.db'
+      - 'recipe.toml'
       - 'opencc/**'
+      - '.ci/**'
   workflow_dispatch:
 
 jobs:
@@ -32,7 +38,10 @@ jobs:
           export rime_dir=~/.config/ibus/rime
           curl -fsSL https://git.io/rime-install | bash -s -- rime/rime-cantonese@install/clean-install-packages.conf
           rm clean-install-packages.conf
-        # Replicate the content of ./.ci/install_schema.sh in lieu of calling it directly to ensure that action is running on checked out branch (e.g. PR refs)
+          # Overlay checked out branch files (e.g. PR refs) so CI tests the PR itself instead of origin/main
+          cp -f ./jyut6ping3*.yaml ./symbols_cantonese.yaml ./essay-cantonese.txt ./predict-cantonese.db "$rime_dir/"
+          mkdir -p "$rime_dir/opencc"
+          cp -f ./opencc/* "$rime_dir/opencc/"
 
       - name: Compile
         run: |
@@ -43,19 +52,10 @@ jobs:
           cat log.tmp
           exit $(cat log.tmp | grep -c ^[EW]) 
 
-  check_jyutping_cpp:
+  check_jyutping:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
-      - run: |
-          echo "Installing prerequisites..."
-          sudo apt-get install libboost-all-dev
-      - run: |
-          echo "Building checker from source..."
-          export LD_LIBRARY_PATH="/usr/lib/boost/lib"
-          g++ .ci/checker.cpp -o checker.o -Ofast -I/usr/include/boost -L/usr/lib/boost/lib -lboost_regex
-          chmod u+x ./checker.o
-      - run: |
-          echo "Checking jyut6ping3.dict.yaml"
-          time ./checker.o jyut6ping3.dict.yaml
+        uses: actions/checkout@v5
+      - name: Check Jyutping dictionaries
+        run: python3 .ci/check_jyutping.py
