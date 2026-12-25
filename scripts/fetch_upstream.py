@@ -47,7 +47,7 @@ with open(join(upstream_dir, 'char.csv'), encoding='utf-8') as f:
         char, jyutping, pron_rank, tone_var, literary_vernacular, comment = line.rstrip('\n').split(',')
         pron_rank = {
             '預設': '',
-            '常用': '5%',
+            '常用': '12%',
             '罕見': '3%',
             '棄用': '0%',
         }[pron_rank]
