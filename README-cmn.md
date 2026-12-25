@@ -86,12 +86,13 @@ emoji 碼表請見 [rime-emoji-cantonese](https://github.com/rime/rime-emoji-can
 
 ### 反查
 
-本方案支援普通話、[粵語兩分](https://github.com/CanCLID/rime-loengfan)、筆畫、倉頡反查，反查鍵：
+本方案支援普通話、[粵語兩分](https://github.com/CanCLID/rime-loengfan)、筆畫、倉頡、速成反查，反查鍵：
 
 - 普通話：<kbd>`</kbd>
 - 粵語兩分：<kbd>r</kbd>
 - 筆畫：<kbd>x</kbd>
 - 倉頡五代：<kbd>v</kbd>
+- 速成五代：<kbd>q</kbd>
 
 ### 特殊符號輸入
 

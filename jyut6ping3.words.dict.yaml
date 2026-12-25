@@ -7,7 +7,7 @@
 
 ---
 name: jyut6ping3.words
-version: "2026.12.24"
+version: "2026.12.25"
 sort: by_weight
 ...
 
@@ -1472,7 +1472,6 @@ sort: by_weight
 畀我	bei2 ngo5
 彼岸	bei2 ngon6
 比拼	bei2 ping3
-畀咗	bei2 saai3
 畀晒	bei2 saai3
 比薩	bei2 saat3
 比試	bei2 si3
@@ -1480,6 +1479,7 @@ sort: by_weight
 畀睇	bei2 tai2
 比畫	bei2 waak6
 畀位	bei2 wai2
+畀咗	bei2 zo2
 畀着	bei2 zoek6
 祕本	bei3 bun2
 祕藏	bei3 cong4
@@ -7223,7 +7223,7 @@ sort: by_weight
 帶起	daai3 hei2
 帶協	daai3 hip3
 帶挈	daai3 hit3
-帶野	daai3 je5
+帶嘢	daai3 je5
 帶氧	daai3 joeng5
 帶攜	daai3 kwai4
 帶菌	daai3 kwan2
@@ -12713,7 +12713,6 @@ sort: by_weight
 嫁禍	gaa3 wo6
 㗎咋	gaa3 zaa3
 咖咋	gaa3 zaa3
-架咋	gaa3 zaa3
 㗎啫	gaa3 ze1
 㗎嗟	gaa3 ze1
 嫁資	gaa3 zi1
@@ -14030,7 +14029,7 @@ sort: by_weight
 𥄫緊	gap6 gan2
 𥄫𥄫	gap6 gap6
 𥄫下	gap6 haa5
-𥄫嘢	gap6 je3
+𥄫嘢	gap6 je5
 𥄫女	gap6 neoi5
 𥄫仔	gap6 zai2
 𥄫住	gap6 zyu6
@@ -15306,7 +15305,7 @@ sort: by_weight
 個啵	go3 bo3
 個噃	go3 bo3
 個唱	go3 coeng3
-箇啲	go3 di3
+箇啲	go3 di1
 個鏡	go3 geng3
 個個	go3 go3
 嗰個	go3 go3
@@ -15687,6 +15686,7 @@ sort: by_weight
 講理	gong2 lei5
 講論	gong2 leon6
 港聞	gong2 man4
+講乜	gong2 mat1
 講咩	gong2 me1
 講明	gong2 ming4
 港女	gong2 neoi2
@@ -15749,7 +15749,6 @@ sort: by_weight
 鋼鍊	gong3 lin2
 鋼鍊	gong3 lin6
 降落	gong3 lok6
-講乜	gong3 mat1
 鋼門	gong3 mun4
 降生	gong3 sang1
 鋼水	gong3 seoi2
@@ -17949,7 +17948,6 @@ sort: by_weight
 蹊徑	hai4 ging3
 奚落	hai4 lok6
 鼷鼠	hai4 syu2
-係呢	hai5 ne1
 係啊	hai6 aa3
 係呀	hai6 aa4
 係波	hai6 bo1
@@ -17968,6 +17966,7 @@ sort: by_weight
 係咪	hai6 mai6
 係咩	hai6 me1
 係麼	hai6 mo1
+係呢	hai6 ne1
 系統	hai6 tung2
 係嗻	hai6 ze1
 黑齷	hak1 ak1
@@ -24050,7 +24049,7 @@ sort: by_weight
 遇難	jyu6 naan6
 預你	jyu6 nei5
 遇啱	jyu6 ngaam1
-預我	jyu6 ngo2
+預我	jyu6 ngo5
 遇溺	jyu6 nik1
 遇溺	jyu6 nik6
 預編	jyu6 pin1
@@ -28445,6 +28444,7 @@ sort: by_weight
 唔識	m4 sik1
 唔少	m4 siu2
 唔想	m4 soeng2
+唔爽	m4 song2
 唔數	m4 sou2
 唔妥	m4 to5
 唔通	m4 tung1
@@ -29463,7 +29463,6 @@ sort: by_weight
 咩戲	me1 hei3
 咩也	me1 jaa5
 咩嘢	me1 je5
-咩野	me1 je5
 咩樣	me1 joeng2
 孭佢	me1 keoi5
 咩料	me1 liu2
@@ -31392,7 +31391,6 @@ sort: by_weight
 午間	ng5 gaan1
 五更	ng5 gaang1
 五金	ng5 gam1
-唔見	ng5 gin3
 五覺	ng5 gok3
 五穀	ng5 guk1
 五官	ng5 gun1
@@ -31413,7 +31411,6 @@ sort: by_weight
 午睡	ng5 seoi6
 午市	ng5 si5
 五小	ng5 siu2
-唔爽	ng5 song2
 五臺	ng5 toi4
 五瘟	ng5 wan1
 五蘊	ng5 wan5
@@ -32021,7 +32018,7 @@ sort: by_weight
 我哋	ngo5 dei6
 我屌	ngo5 diu2
 我瞓	ngo5 fan3
-我架	ngo5 gaa3
+我㗎	ngo5 gaa3
 我國	ngo5 gwok3
 我人	ngo5 jan4
 我溝	ngo5 kau1
@@ -38542,7 +38539,7 @@ sort: by_weight
 笑話	siu3 waa6
 笑位	siu3 wai2
 笑窩	siu3 wo1
-笑左	siu3 zo2
+笑咗	siu3 zo2
 少將	siu3 zoeng3
 笑匠	siu3 zoeng6
 少主	siu3 zyu2
@@ -41100,7 +41097,7 @@ sort: by_weight
 調戲	tiu4 hei3
 調控	tiu4 hung3
 條友	tiu4 jau2
-條野	tiu4 je5
+條嘢	tiu4 je5
 條約	tiu4 joek3
 調謔	tiu4 joek6
 調養	tiu4 joeng5
@@ -49260,7 +49257,7 @@ sort: by_weight
 八倍體	baat3 pui5 tai2
 八十丈	baat3 sap6 zoeng6
 八仙桌	baat3 sin1 coek3
-八仙岭	baat3 sin1 leng5
+八仙嶺	baat3 sin1 leng5
 八仙檯	baat3 sin1 toi2
 八位元	baat3 wai2 jyun4
 八爪魚	baat3 zaau2 jyu4
@@ -49660,16 +49657,11 @@ sort: by_weight
 畀我咯	bei2 ngo5 lok3
 畀我睇	bei2 ngo5 tai2
 彼岸花	bei2 ngon6 faa1
-畀咗錢	bei2 saai3 cin2
 畀晒錢	bei2 saai3 cin2
-畀咗佢	bei2 saai3 keoi5
 畀晒佢	bei2 saai3 keoi5
-畀咗未	bei2 saai3 mei6
 畀晒未	bei2 saai3 mei6
 畀晒面	bei2 saai3 min2
-畀咗你	bei2 saai3 nei5
 畀晒你	bei2 saai3 nei5
-畀咗我	bei2 saai3 ngo5
 畀晒我	bei2 saai3 ngo5
 比薩餅	bei2 saat3 beng2
 畀心機	bei2 sam1 gei1
@@ -49677,6 +49669,11 @@ sort: by_weight
 比時間	bei2 si4 gaan3
 畀雪藏	bei2 syut3 cong4
 畀天收	bei2 tin1 sau1
+畀咗錢	bei2 zo2 cin2
+畀咗佢	bei2 zo2 keoi5
+畀咗未	bei2 zo2 mei6
+畀咗你	bei2 zo2 nei5
+畀咗我	bei2 zo2 ngo5
 畀着你	bei2 zoek6 nei5
 畀着我	bei2 zoek6 ngo5
 畀足錢	bei2 zuk1 cin2
@@ -52771,7 +52768,7 @@ sort: by_weight
 得把聲	dak1 baa2 seng1
 得把嘴	dak1 baa3 zeoi2
 得啖笑	dak1 daam6 siu3
-得架嘞	dak1 gaa3 la3
+得㗎嘞	dak1 gaa3 la3
 得咁笑	dak1 gam3 siu3
 得嘅咩	dak1 ge3 me1
 得個吉	dak1 go3 gat1
@@ -54163,7 +54160,6 @@ sort: by_weight
 𢪎個輪	faat3 go3 leon2
 發稿時	faat3 gou2 si4
 發過嚟	faat3 gwo3 lai4
-發過黎	faat3 gwo3 lai4
 法國號	faat3 gwok3 hou6
 法國人	faat3 gwok3 jan4
 法國嘢	faat3 gwok3 je5
@@ -54236,7 +54232,7 @@ sort: by_weight
 法相宗	faat3 soeng3 zung1
 發上癮	faat3 soeng5 jan5
 發送器	faat3 sung3 hei3
-發蹄騰	faat3 ti4 tang4
+發蹄騰	faat3 tai4 tang4
 發𢚖騰	faat3 ti4 tang4
 發臺瘟	faat3 toi4 wan1
 發瘟雞	faat3 wan1 gai1
@@ -55802,7 +55798,7 @@ sort: by_weight
 急症室	gap1 zing3 sat1
 合你意	gap3 nei5 ji3
 𥄫到實	gap6 dou3 sat6
-𥄫𥄫佢	gap6 gap6 keoi3
+𥄫𥄫佢	gap6 gap6 keoi5
 𥄫一𥄫	gap6 jat1 gap6
 𥄫實晒	gap6 sat6 saai3
 𥄫住佢	gap6 zyu6 keoi5
@@ -56539,6 +56535,7 @@ sort: by_weight
 講埋先	gong2 maai4 sin1
 講文明	gong2 man4 ming4
 講乜啊	gong2 mat1 aa3
+講乜啫	gong2 mat1 ze1
 講呢啲	gong2 nei1 di1
 港女煲	gong2 neoi2 bou1
 港澳生	gong2 ou3 saang1
@@ -56569,7 +56566,6 @@ sort: by_weight
 降雨量	gong3 jyu5 loeng6
 鋼琴師	gong3 kam4 si1
 降落傘	gong3 lok6 saan3
-講乜啫	gong3 mat1 ze1
 鋼片琴	gong3 pin2 kam4
 鋼絲鋸	gong3 si1 goe3
 鋼絲繩	gong3 si1 sing4
@@ -58765,7 +58761,6 @@ sort: by_weight
 好衣食	hou2 ji1 sik6
 好意思	hou2 ji3 si1
 好意頭	hou2 ji3 tau4
-好宜家	hou2 ji4 gaa1
 好易攰	hou2 ji6 gui6
 好易啫	hou2 ji6 ze1
 好易醉	hou2 ji6 zeoi3
@@ -59681,7 +59676,7 @@ sort: by_weight
 有分數	jau5 fan1 sou3
 有符號	jau5 fu4 hou2
 有價講	jau5 gaa3 gong2
-有架咩	jau5 gaa3 me1
+有㗎咩	jau5 gaa3 me1
 有架勢	jau5 gaa3 sai3
 有鑑於	jau5 gaam3 jyu1
 有鑒於	jau5 gaam3 jyu1
@@ -59754,7 +59749,7 @@ sort: by_weight
 有冇得	jau5 mou5 dak1
 有冇貨	jau5 mou5 fo3
 有冇你	jau5 mou5 nei5
-有無上	jau5 mou5 soeng5
+有冇上	jau5 mou5 soeng5
 有冇圖	jau5 mou5 tou4
 有冇折	jau5 mou5 zit3
 有挐褦	jau5 naa1 nang3
@@ -60734,7 +60729,6 @@ sort: by_weight
 愈來愈	jyu6 loi4 jyu6
 預埋佢	jyu6 maai4 keoi5
 預埋你	jyu6 maai4 nei5
-預埋我	jyu6 maai4 ngo2
 預埋我	jyu6 maai4 ngo5
 遇難船	jyu6 naan6 syun4
 遇難者	jyu6 naan6 ze2
@@ -62160,7 +62154,7 @@ sort: by_weight
 撩牙罅	liu1 ngaa4 laa3
 撩喉嚨	liu2 hau4 lung4
 撩撩鼻	liu2 liu2 bei6
-聊電話	liu4 din6 waa3
+聊電話	liu4 din6 waa2
 撩交嗌	liu4 gaau1 aai3
 撩交打	liu4 gaau1 daa2
 療養院	liu4 joeng5 jyun2
@@ -62880,13 +62874,13 @@ sort: by_weight
 唔下載	m4 haa6 zoi3
 唔客氣	m4 haak3 hei3
 唔慳皮	m4 haan1 pei2
-唔係吖	m4 hai2 aa1
 唔喺啊	m4 hai2 aa2
 唔喺喔	m4 hai2 ak1
 唔喺處	m4 hai2 cyu3
 唔喺度	m4 hai2 dou6
 唔喺喇	m4 hai2 laa3
 唔喺處	m4 hai2 syu3
+唔係吖	m4 hai6 aa1
 唔係啊	m4 hai6 aa3
 唔係呀	m4 hai6 aa4
 唔係咓	m4 hai6 aa5
@@ -62939,6 +62933,7 @@ sort: by_weight
 唔惹小	m4 je5 siu2
 唔惹少	m4 je5 siu2
 唔嫌少	m4 jim4 siu2
+唔應該	m4 jing1 goi1
 唔認人	m4 jing6 jan4
 唔要得	m4 jiu3 dak1
 唔要命	m4 jiu3 meng6
@@ -63020,11 +63015,13 @@ sort: by_weight
 唔醒水	m4 sing2 seoi2
 唔少得	m4 siu2 dak1
 唔小氣	m4 siu2 hei3
+唔小心	m4 siu2 sam1
 唔笑你	m4 siu3 nei5
 唔相干	m4 soeng1 gon1
 唔相幹	m4 soeng1 gon3
-唔想架	m4 soeng2 gaa3
+唔想㗎	m4 soeng2 gaa3
 唔想喫	m4 soeng2 hek3
+唔想去	m4 soeng2 heoi3
 唔想喐	m4 soeng2 juk1
 唔想咩	m4 soeng2 me1
 唔想笑	m4 soeng2 siu3
@@ -63560,7 +63557,6 @@ sort: by_weight
 乜嘢料	mat1 je5 liu2
 乜嘢話	mat1 je5 waa2
 乜嚟㗎	mat1 lai4 gaa3
-乜嚟架	mat1 lai4 gaa3
 乜料呀	mat1 liu2 aa3
 乜唔係	mat1 m4 hai6
 乜唔知	mat1 m4 zi1
@@ -63637,7 +63633,6 @@ sort: by_weight
 孭藥煲	me1 joek6 bou1
 咩嚟嘎	me1 lai4 ga4
 咩嚟㗎	me1 lai4 gaa3
-咩嚟架	me1 lai4 gaa3
 咩嚟先	me1 lai4 sin1
 咩靚價	me1 leng3 gaa3
 咩唔錯	me1 m4 co3
@@ -64992,7 +64987,6 @@ sort: by_weight
 五二三	ng5 ji6 saam1
 忤逆仔	ng5 jik6 zai2
 五言詩	ng5 jin4 si1
-唔應該	ng5 jing1 goi1
 五羊城	ng5 joeng4 sing4
 五月病	ng5 jyut6 beng6
 五月茶	ng5 jyut6 caa4
@@ -65012,8 +65006,6 @@ sort: by_weight
 五星級	ng5 sing1 kap1
 五星旗	ng5 sing1 kei4
 五小辣	ng5 siu2 laat6
-唔小心	ng5 siu2 sam1
-唔想去	ng5 soeng2 heoi3
 五天制	ng5 tin1 zai3
 五台山	ng5 toi4 saan1
 五桶櫃	ng5 tung2 gwai6
@@ -65455,7 +65447,7 @@ sort: by_weight
 我瞓着	ngo5 fan3 zoek6
 我家下	ngo5 gaa1 haa5
 我家陣	ngo5 gaa1 zan2
-我架啦	ngo5 gaa3 laa1
+我㗎啦	ngo5 gaa3 laa1
 我隔離	ngo5 gaak3 lei4
 我搞掂	ngo5 gaau2 dim6
 我噉講	ngo5 gam2 gong2
@@ -65488,7 +65480,6 @@ sort: by_weight
 我有排	ngo5 jau5 paai4
 我又玩	ngo5 jau6 waan4
 我依家	ngo5 ji1 gaa1
-我宜家	ngo5 ji4 gaa1
 我而家	ngo5 ji4 gaa1
 我以爲	ngo5 ji5 wai4
 我要畀	ngo5 jiu3 bei2
@@ -67473,7 +67464,6 @@ sort: by_weight
 繡曲線	sau3 kuk1 sin3
 獸力車	sau3 lik6 ce1
 狩獵者	sau3 lip6 ze2
-受唔起	sau3 m3 hei2
 瘦擘擘	sau3 maak1 maak1
 瘦猛猛	sau3 maang2 maang2
 瘦蜢蜢	sau3 maang2 maang2
@@ -67498,6 +67488,7 @@ sort: by_weight
 售樓書	sau6 lau2 syu1
 受領者	sau6 ling5 ze2
 受唔得	sau6 m4 dak1
+受唔起	sau6 m4 hei2
 受你氣	sau6 nei5 hei3
 售票處	sau6 piu3 cyu3
 售票處	sau6 piu3 cyu5
@@ -68169,7 +68160,7 @@ sort: by_weight
 適存度	sik1 cyun4 dou6
 悉達多	sik1 daat6 do1
 熄電腦	sik1 din6 nou5
-熄電話	sik1 din6 waa3
+熄電話	sik1 din6 waa2
 識到人	sik1 dou2 jan4
 識到佢	sik1 dou2 keoi5
 識到你	sik1 dou2 nei5
@@ -68215,7 +68206,6 @@ sort: by_weight
 識轉彎	sik1 zyun2 waan1
 識轉膊	sik1 zyun3 bok3
 識轉軚	sik1 zyun3 taai1
-食鹹水	sik2 haam4 seoi2
 食晏仔	sik6 aan3 zai2
 食晏晝	sik6 aan3 zau3
 食白果	sik6 baak6 gwo2
@@ -68255,6 +68245,7 @@ sort: by_weight
 食貴米	sik6 gwai3 mai5
 食果果	sik6 gwo2 gwo2
 食過世	sik6 gwo3 sai3
+食鹹水	sik6 haam4 seoi2
 食閒口	sik6 haan4 hau2
 食起嚟	sik6 hei2 lei4
 食香腸	sik6 hoeng1 coeng2
@@ -69264,7 +69255,6 @@ sort: by_weight
 算係吖	syun3 hai6 a1
 算係點	syun3 hai6 dim2
 算係噉	syun3 hai6 gam2
-算係咁	syun3 hai6 gam3
 蒜香骨	syun3 hoeng1 gwat1
 算好啦	syun3 hou2 la1
 蒜茸鉗	syun3 jung4 kim4
@@ -70391,7 +70381,7 @@ sort: by_weight
 玩後庭	waan2 hau6 ting4
 玩嘢啊	waan2 je5 aa2
 玩六九	waan2 luk6 gau2
-玩唔起	waan2 m3 hei2
+玩唔起	waan2 m4 hei2
 玩唔玩	waan2 m4 waan2
 玩麻雀	waan2 maa4 zoek2
 玩馬騮	waan2 maa5 lau1
@@ -74081,7 +74071,6 @@ sort: by_weight
 畀我問起	bei2 ngo5 man6 hei2
 畀我睇下	bei2 ngo5 tai2 haa5
 畀我做咩	bei2 ngo5 zou6 me1
-畀咗錢未	bei2 saai3 cin2 mei6
 畀晒錢未	bei2 saai3 cin2 mei6
 畀晒面佢	bei2 saai3 min2 keoi5
 畀晒面你	bei2 saai3 min2 nei5
@@ -74100,6 +74089,7 @@ sort: by_weight
 比色分析	bei2 sik1 fan1 sik1
 畀說話聽	bei2 syut3 waa6 teng1
 畀晝作夜	bei2 zau3 zok3 je6
+畀咗錢未	bei2 zo2 cin2 mei6
 畀足面佢	bei2 zuk1 min2 keoi5
 畀足面你	bei2 zuk1 min2 nei5
 畀足面我	bei2 zuk1 min2 ngo5
@@ -74195,7 +74185,6 @@ sort: by_weight
 邊個來嘅	bin1 go3 loi4 ge3
 邊個算係	bin1 go3 syun3 hai6
 邊個話㗎	bin1 go3 waa6 gaa3
-邊個話架	bin1 go3 waa6 gaa3
 邊個話事	bin1 go3 waa6 si6
 邊喫邊聊	bin1 hek3 bin1 liu4
 邊緣地帶	bin1 jyun4 dei6 daai3
@@ -76715,7 +76704,6 @@ sort: by_weight
 得來不易	dak1 loi4 bat1 ji6
 得隴望蜀	dak1 lung5 mong6 suk6
 得唔得㗎	dak1 m4 dak1 gaa3
-得唔得架	dak1 m4 dak1 gaa3
 得唔得閒	dak1 m4 dak1 haan4
 得唔得囉	dak1 m4 dak1 lo1
 德藝雙馨	dak1 ngai6 soeng1 hing1
@@ -77087,10 +77075,10 @@ sort: by_weight
 電梯公寓	din6 tai1 gung1 jyu6
 電話畀我	din6 waa2 bei2 ngo5
 電話講緊	din6 waa2 gong2 gan2
+電話號簿	din6 waa2 hou6 bou2
 電話號碼	din6 waa2 hou6 maa5
 電話區碼	din6 waa2 keoi1 maa5
 電話信號	din6 waa2 seon3 hou6
-電話號簿	din6 waa3 hou4 bou2
 電玩模型	din6 wun6 mou4 jing4
 電子層數	din6 zi2 cang4 sou3
 電子檔案	din6 zi2 dong2 on3
@@ -81054,7 +81042,6 @@ sort: by_weight
 喺嘅邊度	hai2 ge3 bin1 dou6
 喺口脣邊	hai2 hau2 seon4 bin1
 喺唔喺度	hai2 m4 hai2 dok6
-喺乜嚟架	hai2 mat1 lai4 gaa3
 喺呢幾年	hai2 nei1 gei2 nin4
 喺呢一刻	hai2 nei1 jat1 haak1
 喺你後面	hai2 nei5 hau6 min6
@@ -81079,7 +81066,6 @@ sort: by_weight
 係咯係咯	hai6 lo3 hai6 lo3
 係唔係啊	hai6 m4 hai6 aa3
 係唔係㗎	hai6 m4 hai6 gaa2
-係唔係架	hai6 m4 hai6 gaa3
 係唔係呢	hai6 m4 hai6 le1
 係唔係玩	hai6 m4 hai6 waan4
 係咪本人	hai6 mai6 bun2 jan4
@@ -81087,11 +81073,10 @@ sort: by_weight
 係咪好快	hai6 mai6 hou2 faai3
 係咪好傻	hai6 mai6 hou2 so4
 係咪傻咗	hai6 mai6 so4 zo2
-係咪真架	hai6 mai6 zan1 gaa3
+係咪真㗎	hai6 mai6 zan1 gaa3
 係咪真嘅	hai6 mai6 zan1 ge3
 係乜係物	hai6 mat1 hai6 mat6
 係乜嚟㗎	hai6 mat1 lai4 gaa3
-係乜嚟架	hai6 mat1 lai4 gaa3
 係咩係咪	hai6 me1 hai6 mai6
 係我講嘅	hai6 ngo5 gong2 ge3
 係我細佬	hai6 ngo5 sai3 lou2
@@ -81866,13 +81851,13 @@ sort: by_weight
 開元盛世	hoi1 jyun4 sing6 sai3
 開源節流	hoi1 jyun4 zit3 lau4
 開襟冷衫	hoi1 kam1 laang1 saam1
+開唔開心	hoi1 m4 hoi1 sam1
 開曼羣島	hoi1 maan6 kwan4 dou2
 開明車馬	hoi1 ming4 geoi1 maa5
 開明君主	hoi1 ming4 gwan1 zyu2
 開門見山	hoi1 mun4 gin3 saan1
 開門揖盜	hoi1 mun4 jap1 dou6
 開門受徒	hoi1 mun4 sau6 tou4
-開唔開心	hoi1 ng5 hoi1 sam1
 開篇伊始	hoi1 pin1 ji1 ci2
 開片劈友	hoi1 pin2 pek3 jau2
 開盤匯率	hoi1 pun4 wui6 leot2
@@ -85016,7 +85001,7 @@ sort: by_weight
 粵拼鍵盤	jyut6 ping3 gin6 pun2
 越食越餓	jyut6 sik6 jyut6 ngo6
 月相變化	jyut6 soeng3 bin3 faa3
-閲書報告	jyut6 syu1 bou3 gou3
+閱書報告	jyut6 syu1 bou3 gou3
 越王勾踐	jyut6 wong4 ngau1 cin5
 越活越好	jyut6 wut6 jyut6 hou2
 越俎代庖	jyut6 zo2 doi6 paau4
@@ -85169,7 +85154,7 @@ sort: by_weight
 企企理理	kei5 kei5 lei5 lei5
 企唔住腳	kei5 m4 zyu6 goek3
 企埋一邊	kei5 maai4 jat1 bin1
-企硬喺恕	kei5 ngaang6 hai2 syu3
+企硬喺處	kei5 ngaang6 hai2 syu3
 企劃組織	kei5 waak6 zou2 zik1
 𠽤過先知	kek1 gwo3 sin1 zi1
 祛邪除災	keoi1 ce4 ceoi4 zoi1
@@ -85551,7 +85536,7 @@ sort: by_weight
 躝屍趌路	laan1 si1 gat6 lou6
 躝屍趷路	laan1 si1 gat6 lou6
 蘭摧玉折	laan4 ceoi1 juk6 zit3
-讕大枝野	laan4 daai6 zi1 je5
+讕大枝嘢	laan4 daai6 zi1 je5
 蘭因絮果	laan4 jan1 seoi5 gwo2
 蘭斯洛特	laan4 si1 lok6 dak6
 懶得睬你	laan5 dak1 coi2 nei5
@@ -86597,7 +86582,6 @@ sort: by_weight
 捋高衫袖	lyut3 gou1 saam1 zau6
 劣跡斑斑	lyut3 zik1 baan1 baan1
 劣績斑斑	lyut6 zik1 baan1 baan1
-唔知米價	m3 zi1 mai5 gaa3
 唔包食住	m4 baau1 sik6 zyu6
 唔畀我入	m4 bei2 ngo5 jap6
 唔瞅唔睬	m4 cau1 m4 coi2
@@ -86760,7 +86744,7 @@ sort: by_weight
 唔使噉嘅	m4 sai2 gam2 ge3
 唔使急嘅	m4 sai2 gap1 ge3
 唔使幾耐	m4 sai2 gei2 noi6
-唔使驚架	m4 sai2 geng1 gaa3
+唔使驚㗎	m4 sai2 geng1 gaa3
 唔使驚㗎	m4 sai2 ging1 gaa3
 唔使客氣	m4 sai2 haak3 hei3
 唔使一陣	m4 sai2 jat1 zan6
@@ -88499,12 +88483,11 @@ sort: by_weight
 你哋想點	nei5 dei6 soeng2 dim2
 你點解會	nei5 dim2 gaai2 wui5
 你點知㗎	nei5 dim2 zi1 gaa2
-你點知架	nei5 dim2 zi1 gaa3
 你都喺姐	nei5 dou1 hai2 ze2
 你都係姐	nei5 dou1 hai6 ze1
 你都傻得	nei5 dou1 so4 dak1
 你都傻嘅	nei5 dou1 so4 ge3
-你都知架	nei5 dou1 zi1 gaa3
+你都知㗎	nei5 dou1 zi1 gaa3
 你都知呢	nei5 dou1 zi1 le1
 你都中意	nei5 dou1 zung1 ji3
 你到深圳	nei5 dou3 sam1 zan3
@@ -88558,7 +88541,7 @@ sort: by_weight
 你喺邊啊	nei5 hai2 bin1 aa2
 你喺邊啊	nei5 hai2 bin1 aa3
 你喺邊度	nei5 hai2 bin1 dou6
-你喺度嗎	nei5 hai2 dok6 ma3
+你喺度嗎	nei5 hai2 dou6 ma3
 你係邊位	nei5 hai6 bin1 wai2
 你係得嘅	nei5 hai6 dak1 ge3
 你係老細	nei5 hai6 lou5 sai3
@@ -88582,7 +88565,7 @@ sort: by_weight
 你意思係	nei5 ji3 si1 hai6
 你以前都	nei5 ji5 cin4 dou1
 你以爲我	nei5 ji5 wai4 ngo5
-你給電話	nei5 kap1 din6 waa3
+你給電話	nei5 kap1 din6 waa2
 你兩公婆	nei5 loeng5 gung1 po2
 你唔返去	nei5 m4 faan1 heoi3
 你唔覺咩	nei5 m4 gok3 me1
@@ -89082,7 +89065,7 @@ sort: by_weight
 我又要喫	ngo5 jau6 jiu3 hek3
 我依家係	ngo5 ji1 gaa1 hai6
 我依家好	ngo5 ji1 gaa1 hou2
-我宜家去	ngo5 ji4 gaa1 heoi3
+我而家去	ngo5 ji4 gaa1 heoi3
 我應該點	ngo5 jing1 goi1 dim2
 我應承你	ngo5 jing1 sing4 nei5
 我影無蹤	ngo5 jing2 mou4 zung1
@@ -98390,7 +98373,6 @@ sort: by_weight
 唔使問亞貴	m4 sai2 man6 aa3 gwai3
 唔使問阿桂	m4 sai2 man6 aa3 gwai3
 唔使問阿貴	m4 sai2 man6 aa3 gwai3
-唔駛問亞貴	m4 sai2 man6 aa3 gwai3
 唔死都冇用	m4 sei2 dou1 mou5 jung6
 唔死一身潺	m4 sei2 jat1 san1 saan4
 唔衰攞嚟衰	m4 seoi1 lo2 lai4 seoi1
@@ -101055,7 +101037,7 @@ sort: by_weight
 小星頭啄木鳥	siu2 sing1 tau4 doek3 muk6 niu5
 少數服從多數	siu2 sou3 fuk6 cung4 do1 sou3
 少個鏰都唔得	siu3 go3 bang1 dou1 m4 dak1
-笑左，笑埋右	siu3 zo2 siu3 maai4 jau6
+笑咗，笑埋右	siu3 zo2 siu3 maai4 jau6
 瑣羅亞斯德教	so2 lo4 aa3 si1 dak1 gaau3
 相請不如偶遇	soeng1 cing2 bat1 jyu4 ngau5 jyu6
 相當於或大於	soeng1 dong1 jyu1 waak6 daai6 jyu1
@@ -101757,7 +101739,7 @@ sort: by_weight
 有意栽花花不發	jau5 ji3 zoi1 faa1 faa1 bat1 faat3
 有異曲同工之妙	jau5 ji6 kuk1 tung4 gung1 zi1 miu6
 有其父必有其子	jau5 kei4 fu6 bit1 jau5 kei4 zi2
-有便宜唔好洗頸	jau5 pin4 ji4 m1 hou2 sai2 geng2
+有便宜唔好使頸	jau5 pin4 ji4 m4 hou2 sai2 geng2
 有殺錯，冇放過	jau5 saat3 co3 mou5 fong3 gwo3
 有仇不報非君子	jau5 sau4 bat1 bou3 fei1 gwan1 zi2
 有所得必有所失	jau5 so2 dak1 bit1 jau5 so2 sat1
@@ -102086,7 +102068,6 @@ sort: by_weight
 旋轉行李傳送帶	syun4 zyun2 hang4 lei5 cyun4 sung3 daai2
 說曹操曹操就到	syut3 cou4 cou1 cou4 cou1 zau6 dou3
 說時遲，那時快	syut3 si4 ci4 naa5 si4 faai3
-說話唔可以亂講	syut3 waa6 m4 ho2 ji5 lyun2 gong2
 說話唔可以亂講	syut3 waa6 m4 ho2 ji5 lyun6 gong2
 太陽底下無新事	taai3 joeng4 dai2 haa6 mou4 san1 si6
 太陽曬到頭殼頂	taai3 joeng4 saai3 dou3 tau4 hok3 deng2
@@ -102464,8 +102445,7 @@ sort: by_weight
 同一個鼻哥窿出氣	tung4 jat1 go3 bei6 go1 lung1 ceot1 hei3
 童子軍跳彈牀是但	tung4 zi2 gwan1 tiu3 daan6 cong4 si6 daan6
 話一就一話二就二	waa6 jat1 zau6 jat1 waa6 ji6 zau6 ji6
-畫公仔唔使畫出腸	waak6 gung1 zai2 m3 sai2 waak6 ceot1 coeng2
-畫公仔唔駛畫出腸	waak6 gung1 zai2 m3 sai2 waak6 ceot1 coeng2
+畫公仔唔使畫出腸	waak6 gung1 zai2 m4 sai2 waak6 ceot1 coeng2
 橫又係死掂又係死	waang4 jau6 hai6 sei2 dim6 jau6 hai6 sei2
 衛生署控菸辦公室	wai6 sang1 cyu5 hung3 jin1 baan6 gung1 sat1
 和平共處五項原則	wo4 ping4 gung6 cyu2 ng5 hong6 jyun4 zak1
@@ -103190,7 +103170,7 @@ fi li fe le	fi4 li1 fe4 le4
 一個招牌磧落嚟都磧死幾件	jat1 go3 ziu1 paai4 zaak3 lok6 lai4 dou1 zaak3 sei2 gei2 gin6
 日頭唔好講人夜晚唔好講鬼	jat6 tau2 m4 hou2 gong2 jan4 je6 maan5 m4 hou2 gong2 gwai2
 又要做雞，又要攞貞節牌坊	jau6 jiu3 zou6 gai1 jau6 jiu3 lo2 zing1 zit1 paai4 fong1
-嘢可以亂食說話唔可以亂講	je4 ho2 ji5 lyun6 sik6 syut3 waa6 m4 ho2 ji5 lyun6 gong2
+嘢可以亂食說話唔可以亂講	je5 ho2 ji5 lyun6 sik6 syut3 waa6 m4 ho2 ji5 lyun6 gong2
 以其人之道，還治其人之身	ji5 kei4 jan4 zi1 dou6 waan4 zi6 kei4 jan4 zi1 san1
 兩公婆見鬼，唔係你就係我	loeng5 gung1 po2 gin3 gwai2 m4 hai6 nei5 zau6 hai6 ngo5
 勞心者治人，勞力者治於人	lou4 sam1 ze2 zi6 jan4 lou4 lik6 ze2 zi6 jyu1 jan4
@@ -103221,7 +103201,6 @@ fi li fe le	fi4 li1 fe4 le4
 日頭唔好講人，夜晚唔好講鬼	jat6 tau2 m4 hou2 gong2 jan4 je6 maan5 m4 hou2 gong2 gwai2
 又要馬兒好，又要馬兒不喫草	jau6 jiu3 maa5 ji4 hou2 jau6 jiu3 maa5 ji4 bat1 hek3 cou2
 又要馬兒跑，又要馬兒不喫草	jau6 jiu3 maa5 ji4 paau2 jau6 jiu3 maa5 ji4 bat1 hek3 cou2
-嘢可以亂食，說話唔可以亂講	je5 ho2 ji5 lyun6 sik6 syut3 waa6 m4 ho2 ji5 lyun2 gong2
 嘢可以亂食，說話唔可以亂講	je5 ho2 ji5 lyun6 sik6 syut3 waa6 m4 ho2 ji5 lyun6 gong2
 馬無夜草不肥，人無外快不富	maa5 mou4 je6 cou2 bat1 fei4 jan4 mou4 ngoi6 faai3 bat1 fu3
 冇咁大個頭就唔好戴咁大頂帽	mou5 gam3 daai6 go3 tau4 zau6 m4 hou2 daai3 gam3 daai6 deng2 mou2

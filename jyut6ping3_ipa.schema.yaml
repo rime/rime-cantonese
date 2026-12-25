@@ -6,7 +6,7 @@ __include: jyut6ping3.schema:/
 schema:
   schema_id: jyut6ping3_ipa
   name: 粵語拼音（IPA版）
-  version: "2021.04.02"
+  version: "2026.12.25"
   author:
     - Ayaka Mikazuki <ayaka@mail.shn.hk>
     - LeiMaau <leimaau@qq.com>
@@ -39,7 +39,7 @@ translator:
     - xform/,y(n|t)/,jy$1/                            # 齒齦音前正確寫法係 y
     - xform/,y/,j/                                    # 否則音節開頭嘅 y 正確寫法係 j
 
-    - xform/([,qgkŋh]oe)t/$1d/                        # 兼容韻母 oet，將 t 改成 d 以避開第 49 行嘅處理，喺第 63 行改返轉頭
+    - xform/([,gkŋh]oe)t/$1d/                         # 兼容韻母 oet，將 t 改成 d 以避開第 49 行嘅處理，喺第 62 行改返轉頭
     - xform/eo|oe/œ/                                  # eo/oe 容錯
     - xform/yu/y/                                     # yu 表示 y 音
     - xform/aa/r/                                     # aa 併入 r 快捷鍵
@@ -57,7 +57,6 @@ translator:
     - xform/[ːɐoɵe][ptdk]/$&̚/                         # 標示入聲音，其中 d 處理緊第 42 行
 
     - xform/,([ptc]|kw?)/$&ʰ/                         # 標示送氣音
-    - xform/,q/,ʔ/                                    # 標示喉塞音
     - xform/[kg]w/kʷ/                                 # 標示圓唇音
     - xform/c|z/t͡s/                                   # 標示塞擦音
     - xlit/bdg/ptk/                                   # 改為清音
