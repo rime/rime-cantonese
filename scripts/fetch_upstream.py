@@ -1,7 +1,8 @@
 import sys
 from datetime import datetime
 import pytz
-from os.path import basename, join
+from os.path import basename, isfile, join
+import re
 from glob import iglob
 import sys
 from operator import itemgetter
@@ -84,3 +85,39 @@ with open('jyut6ping3.words.dict.yaml', 'w', encoding='utf-8') as f:
         if prev_line != line:
             print(*line, sep='\t', file=f)
             prev_line = line
+
+# prune word-only shadow duplicates in maps / phrase covered by words
+
+words_surfaces = {entry[0] for entry in words_list}
+
+for dict_filename in ('jyut6ping3.maps.dict.yaml', 'jyut6ping3.phrase.dict.yaml'):
+    if not isfile(dict_filename):
+        continue
+    with open(dict_filename, encoding='utf-8') as f:
+        raw_lines = [ln.rstrip('\r\n') for ln in f]
+    out_lines = []
+    in_body = False
+    removed = 0
+    seen = set()
+    for raw in raw_lines:
+        if not in_body:
+            if raw.startswith('version:'):
+                raw = re.sub(r'^version:\s*".*"$', f'version: "{current_date}"', raw)
+            out_lines.append(raw)
+            if raw == '...':
+                in_body = True
+            continue
+        if not raw or raw.startswith('#'):
+            out_lines.append(raw)
+            continue
+        surf = raw.split('\t', 1)[0].strip()
+        if surf in words_surfaces or surf in seen:
+            removed += 1
+            continue
+        seen.add(surf)
+        out_lines.append(raw)
+    if removed > 0:
+        with open(dict_filename, 'w', encoding='utf-8') as f:
+            for ln in out_lines:
+                print(ln, file=f)
+
