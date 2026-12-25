@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  本項目由「粵語計算語言學基礎建設組」（<a href="https://github.com/CanCLID">@CanCLID</a>）開發同維護，全庫循「<a href="https://creativecommons.org/licenses/by/4.0/">共享創意-署名 4.0 國際（CC BY 4.0）</a>」協議發佈。
+  本項目由<a href="https://canclid.org/">粵語計算語言學基礎建設組 CanCLID</a>開發同維護，全庫循「<a href="https://creativecommons.org/licenses/by/4.0/">共享創意-署名 4.0 國際（CC BY 4.0）</a>」協議發佈。
 </p>
 
 <p align="center">
