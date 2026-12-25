@@ -84,6 +84,18 @@ emoji 碼表請見 [rime-emoji-cantonese](https://github.com/rime/rime-emoji-can
   states: [冇 Emoji, 有 Emoji]
 ```
 
+### 聯想詞輸入
+
+本方案內置基於粵語口語語料訓練的聯想詞庫（`predict-cantonese.db`），預設為**關閉**狀態（避免上屏後自動彈出候選面板）。如需臨時開啓，可按 <kbd>Ctrl</kbd> + <kbd>`</kbd> 打開菜單並選擇「開啓聯想詞」。
+
+如果想永久預設開啓聯想詞，可將 `jyut6ping3.schema.yaml` 中 `switches` 的 `prediction` 改爲 `reset: 1`：
+
+```yaml
+- name: prediction
+  states: [ 關閉聯想詞, 開啓聯想詞 ]
+  reset: 1
+```
+
 ### 反查
 
 本方案支援普通話、[粵語兩分](https://github.com/CanCLID/rime-loengfan)、筆畫、倉頡、速成反查，反查鍵：

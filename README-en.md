@@ -82,6 +82,18 @@ Please use the following snippet under `switches` in `jyut6ping3.schema.yaml` to
   states: [冇 Emoji, 有 Emoji]
 ```
 
+### Next-word prediction
+
+This schema includes a Cantonese next-word prediction database (`predict-cantonese.db`), which is **disabled by default** so the candidate menu does not pop up automatically after committing a word. You can toggle it at any time via <kbd>Ctrl</kbd> + <kbd>`</kbd> and selecting 「開啓聯想詞」.
+
+To enable next-word prediction by default, set `reset: 1` under the `prediction` switch in `jyut6ping3.schema.yaml`:
+
+```yaml
+- name: prediction
+  states: [ 關閉聯想詞, 開啓聯想詞 ]
+  reset: 1
+```
+
 ### Reverse lookup
 
 This schema also allows the user to lookup Cantonese words with Putonghua Pinyin, [Loengfan](https://github.com/CanCLID/rime-loengfan), stroke order, Cangjie, and Quick code. Click the following button in edit mode to enable the respective reverse lookup option:
