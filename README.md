@@ -13,11 +13,12 @@
 <h1 align="center">中州韻輸入法粵語拼音方案</h1>
 
 <p align="center">
-  <a href="https://www.jyutping.org/"><img src="https://img.shields.io/badge/%E7%B2%B5%E6%8B%BC-Jyutping-1678d3?style=for-the-badge" alt="Jyutping"/></a>
-  <a href="https://github.com/rime/rime-cantonese/releases"><img src="https://img.shields.io/github/v/release/rime/rime-cantonese?color=1368ba&label=%E7%A9%A9%E5%AE%9A%E7%99%BC%E4%BD%88%E7%89%88%E6%9C%AC&style=for-the-badge" alt="Release"/></a>
-  <a href="https://github.com/rime/rime-cantonese/actions/workflows/deploy-test.yml"><img alt="編譯測試" src="https://img.shields.io/github/actions/workflow/status/rime/rime-cantonese/deploy-test.yml?label=%E7%B7%A8%E8%AD%AF%E6%B8%AC%E8%A9%A6&logo=github&style=for-the-badge"/></a>
-  <a href="https://github.com/rime/rime-cantonese/issues"><img src="https://img.shields.io/badge/%E6%AD%A1%E8%BF%8E-%E5%8F%83%E8%88%87%E8%B2%A2%E7%8D%BB-1dd3b0?style=for-the-badge&logo=github" alt="Contributions Welcome"/></a>
-  <a href="https://t.me/rime_cantonese"><img src="https://img.shields.io/badge/Telegram-%E4%BA%A4%E6%B5%81%E7%B5%84-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+  <a href="https://github.com/rime/rime-cantonese/releases"><img src="https://img.shields.io/github/v/release/rime/rime-cantonese?style=flat&label=%E7%A9%A9%E5%AE%9A%E7%89%88%E6%9C%AC&labelColor=12151C&color=0969da" alt="Release" height="24"/></a>
+  <a href="https://github.com/rime/rime-cantonese/actions/workflows/deploy-test.yml"><img src="https://img.shields.io/github/actions/workflow/status/rime/rime-cantonese/deploy-test.yml?style=flat&label=%E7%B7%A8%E8%AD%AF%E6%B8%AC%E8%A9%A6&labelColor=12151C&logo=github&logoColor=white" alt="編譯測試" height="24"/></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/divider-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/divider-light.svg"/><img src="./assets/badges/divider-light.svg" alt="" height="24"/></picture>
+  <a href="https://www.jyutping.org/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/jyutping-zh-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/jyutping-zh-light.svg"/><img src="./assets/badges/jyutping-zh-light.svg" alt="粵拼 Jyutping" height="24"/></picture></a>
+  <a href="https://t.me/rime_cantonese"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/telegram-zh-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/telegram-zh-light.svg"/><img src="./assets/badges/telegram-zh-light.svg" alt="Telegram 交流組" height="24"/></picture></a>
+  <a href="https://github.com/rime/rime-cantonese/issues"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/contribute-zh-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/contribute-zh-light.svg"/><img src="./assets/badges/contribute-zh-light.svg" alt="參與貢獻" height="24"/></picture></a>
 </p>
 
 <p align="center">

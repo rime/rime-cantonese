@@ -13,15 +13,16 @@
 <h1 align="center">Rime IME Cantonese Input Schema(Jyutping)</h1>
 
 <p align="center">
-  <a href="https://www.jyutping.org/en/"><img src="https://img.shields.io/badge/Jyutping-1678d3?style=for-the-badge" alt="Jyutping"/></a>
-  <a href="https://github.com/rime/rime-cantonese/releases"><img src="https://img.shields.io/github/v/release/rime/rime-cantonese?color=1368ba&style=for-the-badge" alt="Release"/></a>
-  <a href="https://github.com/rime/rime-cantonese/actions/workflows/deploy-test.yml"><img alt="Build Status" src="https://img.shields.io/github/actions/workflow/status/rime/rime-cantonese/deploy-test.yml?label=Build&logo=github&style=for-the-badge"/></a>
-  <a href="https://github.com/rime/rime-cantonese/issues"><img src="https://img.shields.io/badge/Contribute-1dd3b0?style=for-the-badge&logo=github" alt="Contributions Welcome"/></a>
-  <a href="https://t.me/rime_cantonese"><img src="https://img.shields.io/badge/Telegram-Group-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
+  <a href="https://github.com/rime/rime-cantonese/releases"><img src="https://img.shields.io/github/v/release/rime/rime-cantonese?style=flat&label=Release&labelColor=12151C&color=0969da" alt="Release" height="24"/></a>
+  <a href="https://github.com/rime/rime-cantonese/actions/workflows/deploy-test.yml"><img src="https://img.shields.io/github/actions/workflow/status/rime/rime-cantonese/deploy-test.yml?style=flat&label=Build&labelColor=12151C&logo=github&logoColor=white" alt="Build Status" height="24"/></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/divider-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/divider-light.svg"/><img src="./assets/badges/divider-light.svg" alt="" height="24"/></picture>
+  <a href="https://www.jyutping.org/en/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/jyutping-en-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/jyutping-en-light.svg"/><img src="./assets/badges/jyutping-en-light.svg" alt="Jyutping" height="24"/></picture></a>
+  <a href="https://t.me/rime_cantonese"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/telegram-en-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/telegram-en-light.svg"/><img src="./assets/badges/telegram-en-light.svg" alt="Telegram Group" height="24"/></picture></a>
+  <a href="https://github.com/rime/rime-cantonese/issues"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/badges/contribute-en-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="./assets/badges/contribute-en-light.svg"/><img src="./assets/badges/contribute-en-light.svg" alt="Contribute" height="24"/></picture></a>
 </p>
 
 <p align="center">
-  Developed and maintained by the Cantonese Computational Linguistics Infrastructure Development Workgroup (<a href="https://github.com/CanCLID">@CanCLID</a>).<br/>
+  Developed and maintained by the <a href="https://canclid.org/">Cantonese Computational Linguistics Infrastructure Development Workgroup (CanCLID)</a>.<br/>
   Released under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License (CC BY 4.0)</a>.
 </p>
 
