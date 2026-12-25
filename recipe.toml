@@ -1,0 +1,16 @@
+[recipe]
+id = "cantonese"
+name = "粵語拼音"
+description = "Rime 粵語拼音輸入方案（含粵語詞頻表與聯想詞庫）"
+dependencies = ["prelude"]
+
+[install]
+source = [
+  "jyut6ping3*.yaml",
+  "symbols_cantonese.yaml",
+  "essay-cantonese.txt",
+]
+assets = [
+  "opencc/*",
+  "predict-cantonese.db",
+]

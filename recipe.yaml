@@ -1,0 +1,13 @@
+# encoding: utf-8
+---
+recipe:
+  Rx: cantonese
+  description: >-
+    Install rime-cantonese schema, dictionaries, essay, OpenCC data, and candidate prediction database
+
+install_files:
+  - jyut6ping3*.yaml
+  - symbols_cantonese.yaml
+  - essay-cantonese.txt
+  - predict-cantonese.db
+  - opencc/*

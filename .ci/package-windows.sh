@@ -44,6 +44,10 @@ cp -rf "$SCHEMA_DIR/"* data
 mkdir ../resource
 wget https://raw.githubusercontent.com/rime/weasel/refs/tags/${WEASEL_VERSION}/resource/weasel.ico -P ../resource
 wget https://raw.githubusercontent.com/rime/weasel/refs/tags/${WEASEL_VERSION}/output/install.nsi
+# Ensure candidate prediction database (*.db) in data/ is packaged by NSIS
+if ! grep -q 'data\\\*\.db' install.nsi; then
+  sed -i 's|File /nonfatal "data\\\*\.gram"|File /nonfatal "data\\*.gram"\n  File /nonfatal "data\\*.db"|' install.nsi
+fi
 mkdir archives
 makensis.exe //DWEASEL_VERSION=$WEASEL_VERSION //DPRODUCT_VERSION=$WEASEL_VERSION install.nsi
 
