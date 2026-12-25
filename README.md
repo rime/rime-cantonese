@@ -1,5 +1,15 @@
 [English](README-en.md) | [官話](README-cmn.md)
 
+<p align="center">
+  <a href="https://canclid.org/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/canclid-lockup-horizontal-on-dark.svg"/>
+      <source media="(prefers-color-scheme: light)" srcset="./assets/canclid-lockup-horizontal.svg"/>
+      <img src="./assets/canclid-lockup-horizontal.svg" alt="CanCLID 粵語計算語言學基礎建設組" width="240"/>
+    </picture>
+  </a>
+</p>
+
 <h1 align="center">中州韻輸入法粵語拼音方案</h1>
 
 <p align="center">
@@ -7,6 +17,7 @@
   <a href="https://github.com/rime/rime-cantonese/releases"><img src="https://img.shields.io/github/v/release/rime/rime-cantonese?color=1368ba&label=%E7%A9%A9%E5%AE%9A%E7%99%BC%E4%BD%88%E7%89%88%E6%9C%AC&style=for-the-badge" alt="Release"/></a>
   <a href="https://github.com/rime/rime-cantonese/actions/workflows/deploy-test.yml"><img alt="編譯測試" src="https://img.shields.io/github/actions/workflow/status/rime/rime-cantonese/deploy-test.yml?label=%E7%B7%A8%E8%AD%AF%E6%B8%AC%E8%A9%A6&logo=github&style=for-the-badge"/></a>
   <a href="https://github.com/rime/rime-cantonese/issues"><img src="https://img.shields.io/badge/%E6%AD%A1%E8%BF%8E-%E5%8F%83%E8%88%87%E8%B2%A2%E7%8D%BB-1dd3b0?style=for-the-badge&logo=github" alt="Contributions Welcome"/></a>
+  <a href="https://t.me/rime_cantonese"><img src="https://img.shields.io/badge/Telegram-%E4%BA%A4%E6%B5%81%E7%B5%84-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
 </p>
 
 <p align="center">
@@ -15,15 +26,6 @@
 
 <p align="center">
   <a href="https://jyutping.net"><img src="https://github.com/user-attachments/assets/aa3833a0-f520-46dd-823f-d0e4300f76a6" alt="jyutping.net 一鍵下載粵拼輸入法"/></a>
-</p>
-
-<p align="center">
-  <b>詞庫收字收音問題反饋</b>：
-  <a href="https://forms.gle/83cVEAiahr9wjyyq6"><img src="https://img.shields.io/badge/Google_Form-1678d3?style=flat-square&logo=google&logoColor=white" alt="Google Form"/></a>
-  <a href="https://wj.qq.com/s2/7613837/0794"><img src="https://img.shields.io/badge/%E9%A8%B0%E8%A8%8A%E5%95%8F%E5%8D%B7-07c160?style=flat-square" alt="騰訊問卷"/></a>
-  &nbsp;｜&nbsp;
-  <b>Telegram 交流組</b>：
-  <a href="https://t.me/rime_cantonese"><img src="https://img.shields.io/badge/t.me%2Frime__cantonese-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/></a>
 </p>
 
 > [!WARNING]

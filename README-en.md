@@ -1,12 +1,23 @@
 [粵語](README.md) | [官話](README-cmn.md)
 
+<p align="center">
+  <a href="https://canclid.org/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/canclid-lockup-horizontal-on-dark.svg"/>
+      <source media="(prefers-color-scheme: light)" srcset="./assets/canclid-lockup-horizontal.svg"/>
+      <img src="./assets/canclid-lockup-horizontal.svg" alt="CanCLID — Cantonese Computational Linguistics Infrastructure Development Workgroup" width="240"/>
+    </picture>
+  </a>
+</p>
+
 <h1 align="center">Rime IME Cantonese Input Schema(Jyutping)</h1>
 
 <p align="center">
-  <a href="https://www.jyutping.org/en/"><img src="https://img.shields.io/badge/Romanization-Jyutping-1678d3?style=for-the-badge" alt="Jyutping"/></a>
+  <a href="https://www.jyutping.org/en/"><img src="https://img.shields.io/badge/Jyutping-1678d3?style=for-the-badge" alt="Jyutping"/></a>
   <a href="https://github.com/rime/rime-cantonese/releases"><img src="https://img.shields.io/github/v/release/rime/rime-cantonese?color=1368ba&style=for-the-badge" alt="Release"/></a>
   <a href="https://github.com/rime/rime-cantonese/actions/workflows/deploy-test.yml"><img alt="Build Status" src="https://img.shields.io/github/actions/workflow/status/rime/rime-cantonese/deploy-test.yml?label=Build&logo=github&style=for-the-badge"/></a>
-  <a href="https://github.com/rime/rime-cantonese/issues"><img src="https://img.shields.io/badge/Contributions-Welcome-1dd3b0?style=for-the-badge&logo=github" alt="Contributions Welcome"/></a>
+  <a href="https://github.com/rime/rime-cantonese/issues"><img src="https://img.shields.io/badge/Contribute-1dd3b0?style=for-the-badge&logo=github" alt="Contributions Welcome"/></a>
+  <a href="https://t.me/rime_cantonese"><img src="https://img.shields.io/badge/Telegram-Group-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
 </p>
 
 <p align="center">
@@ -16,15 +27,6 @@
 
 <p align="center">
   <a href="https://jyutping.net"><img src="https://github.com/user-attachments/assets/f1e5b71f-f60e-4c35-8744-2513ce9e643b" alt="Download Rime Cantonese at jyutping.net"/></a>
-</p>
-
-<p align="center">
-  <b>Data &amp; Pronunciation Feedback</b>:
-  <a href="https://forms.gle/83cVEAiahr9wjyyq6"><img src="https://img.shields.io/badge/Google_Form-1678d3?style=flat-square&logo=google&logoColor=white" alt="Google Form"/></a>
-  <a href="https://wj.qq.com/s2/7613837/0794"><img src="https://img.shields.io/badge/%E9%A8%B0%E8%A8%8A%E5%95%8F%E5%8D%B7-07c160?style=flat-square" alt="Tencent Survey"/></a>
-  &nbsp;｜&nbsp;
-  <b>Telegram Community</b>:
-  <a href="https://t.me/rime_cantonese"><img src="https://img.shields.io/badge/t.me%2Frime__cantonese-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/></a>
 </p>
 
 > [!WARNING]
