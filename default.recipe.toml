@@ -1,0 +1,18 @@
+[recipe]
+id = "default"
+name = "粵語拼音預設安裝配方"
+description = "Configurate rime-cantonese installation"
+dependencies = [
+  "cantonese",
+  "rime/rime-emoji-cantonese",
+  "CanCLID/rime-loengfan",
+]
+
+[[steps]]
+patch = { config = "default", key = "installed_from", value = "rime-cantonese" }
+
+[[steps]]
+add = ["jyut6ping3", "cangjie5", "quick5", "stroke", "luna_pinyin"]
+
+[[steps]]
+patch = { config = "default", key = "menu/page_size", value = "8" }

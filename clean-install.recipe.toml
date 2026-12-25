@@ -1,0 +1,24 @@
+[recipe]
+id = "clean-install"
+name = "粵語拼音全新安裝配方"
+description = "Configurate rime-cantonese clean installation"
+dependencies = [
+  "prelude",
+  "essay",
+  "cantonese",
+  "rime/rime-emoji-cantonese",
+  "cangjie",
+  "quick",
+  "stroke",
+  "luna-pinyin",
+  "CanCLID/rime-loengfan",
+]
+
+[[steps]]
+patch = { config = "default", key = "installed_from", value = "rime-cantonese" }
+
+[[steps]]
+add = ["jyut6ping3", "cangjie5", "quick5", "stroke", "luna_pinyin"]
+
+[[steps]]
+patch = { config = "default", key = "menu/page_size", value = "8" }
