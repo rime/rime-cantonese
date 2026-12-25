@@ -1,92 +1,124 @@
 [粵語](README.md) | [官話](README-cmn.md)
 
-<h1 align="center">Rime Cantonese Input</h1>
+<h1 align="center">Rime IME Cantonese Input Schema(Jyutping)</h1>
 
 <p align="center">
-<a href="https://github.com/rime/rime-cantonese/issues"><img src="https://img.shields.io/badge/Contributions-Welcomed-1dd3b0?style=for-the-badge&logo=github"/></a>
-<a href="https://github.com/rime/rime-cantonese/releases"><img src="https://img.shields.io/github/v/release/rime/rime-cantonese?color=38618c&style=for-the-badge"/></a>
-<img alt="GitHub Workflow Status" src="https://img.shields.io/github/actions/workflow/status/rime/rime-cantonese/package.yml?label=Deploy&logo=github&style=for-the-badge">
+  <a href="https://www.jyutping.org/en/"><img src="https://img.shields.io/badge/Romanization-Jyutping-1678d3?style=for-the-badge" alt="Jyutping"/></a>
+  <a href="https://github.com/rime/rime-cantonese/releases"><img src="https://img.shields.io/github/v/release/rime/rime-cantonese?color=1368ba&style=for-the-badge" alt="Release"/></a>
+  <a href="https://github.com/rime/rime-cantonese/actions/workflows/deploy-test.yml"><img alt="Build Status" src="https://img.shields.io/github/actions/workflow/status/rime/rime-cantonese/deploy-test.yml?label=Build&logo=github&style=for-the-badge"/></a>
+  <a href="https://github.com/rime/rime-cantonese/issues"><img src="https://img.shields.io/badge/Contributions-Welcome-1dd3b0?style=for-the-badge&logo=github" alt="Contributions Welcome"/></a>
+</p>
 
-This work is developed and maintained by the Cantonese Computational Linguistics Infrastructure Development Workgroup ([@CanCLID](https://github.com/CanCLID)). The main part of this work is released under a [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/). `jyut6ping3.maps` is released under a [Open Data Commons Open Database v1.0 License](https://opendatacommons.org/licenses/odbl/).
+<p align="center">
+  Developed and maintained by the Cantonese Computational Linguistics Infrastructure Development Workgroup (<a href="https://github.com/CanCLID">@CanCLID</a>).<br/>
+  Released under the <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License (CC BY 4.0)</a>.
+</p>
 
-<p align="center"><a href="https://jyutping.net"><img src="https://github.com/user-attachments/assets/f1e5b71f-f60e-4c35-8744-2513ce9e643b"/></a></p>
+<p align="center">
+  <a href="https://jyutping.net"><img src="https://github.com/user-attachments/assets/f1e5b71f-f60e-4c35-8744-2513ce9e643b" alt="Download Rime Cantonese at jyutping.net"/></a>
+</p>
 
-Feel free to ask for help in the [Telegram group](https://t.me/rime_cantonese) if you encounter any problem.
+<p align="center">
+  <b>Data &amp; Pronunciation Feedback</b>:
+  <a href="https://forms.gle/83cVEAiahr9wjyyq6"><img src="https://img.shields.io/badge/Google_Form-1678d3?style=flat-square&logo=google&logoColor=white" alt="Google Form"/></a>
+  <a href="https://wj.qq.com/s2/7613837/0794"><img src="https://img.shields.io/badge/%E9%A8%B0%E8%A8%8A%E5%95%8F%E5%8D%B7-07c160?style=flat-square" alt="Tencent Survey"/></a>
+  &nbsp;｜&nbsp;
+  <b>Telegram Community</b>:
+  <a href="https://t.me/rime_cantonese"><img src="https://img.shields.io/badge/t.me%2Frime__cantonese-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/></a>
+</p>
+
+> [!WARNING]
+> **Note for macOS Squirrel Users**: Updating via Squirrel's built-in updater replaces the bundled Cantonese schemas with stock Mandarin defaults. Please download the pre-packaged `.pkg` installer from [Releases](https://github.com/rime/rime-cantonese/releases) or [jyutping.net](https://jyutping.net) and reinstall (no need to uninstall first; log out and log back in after installation).
 
 ---
 
-Schema name: ℞ `cantonese`
+## Typing Demo
 
-`jyut6ping3` is the Jyutping input method schema, while `jyut6ping3_ipa` is the IPA typesetting version.
+This recipe ships two schemas: **`jyut6ping3`** (numbered-tone Jyutping display) and **`jyut6ping3_ipa`** (IPA transcription display). Press <kbd>Space</kbd> to commit Chinese characters, or <kbd>Ctrl</kbd> + <kbd>Enter</kbd> to commit the Jyutping / IPA string directly.
 
-**Feedback Form for Data Issues**：[![Google Form](https://img.shields.io/badge/Google_Form-white?style=flat-square&logo=google)](https://forms.gle/83cVEAiahr9wjyyq6) [![騰訊問卷](https://img.shields.io/badge/%E9%A8%B0%E8%A8%8A%E5%95%8F%E5%8D%B7-brightgreen?style=flat-square)](https://wj.qq.com/s2/7613837/0794)
+| Jyutping (`jyut6ping3`) | Jyutping · IPA (`jyut6ping3_ipa`) |
+| :---: | :---: |
+| <img src="./demo/tone.svg" alt="Rime Cantonese Jyutping tone demo" width="400"/> | <img src="./demo/ipa.svg" alt="Rime Cantonese IPA demo" width="400"/> |
 
-**Telegram User Chat Room**: [![t.me/rime_cantonese](https://img.shields.io/badge/rime_cantonese-blue?style=flat-square&logo=telegram)](https://t.me/rime_cantonese)
+## Quick Installation
 
-**Romanization Scheme**
+| Platform / Method | Installation |
+| :--- | :--- |
+| **Windows / macOS Bundled Installers** | Download one-click Weasel (`.exe`) or Squirrel (`.pkg`) installers from [**jyutping.net**](https://jyutping.net) or [**GitHub Releases**](https://github.com/rime/rime-cantonese/releases) |
+| **Plum (`rime-install`) Recipe** | Recipe: ℞ **`cantonese`** (`bash rime-install cantonese`) |
+| **Debian / Ubuntu** | `sudo apt install ibus-rime rime-data-jyut6ping3` (or with `fcitx5-rime`) |
+| **Arch Linux** | `sudo pacman -S rime-cantonese` |
 
-- This schema **only** supports the _LSHK Jyutping Romanization Scheme_ (**粵拼** in Chinese):
-  - [Jyutping 粵拼 | LSHK](https://www.lshk.org/jyutping)
-  - [Jyutping: The Linguistics Society of Hong Kong Cantonese Romanization Scheme](https://www.jyutping.org/en/jyutping/)
-  - [Jyutping](https://en.wikipedia.org/wiki/Jyutping)
-- For users of other romanization schemes (e.g. Yale, EduHK), please download the corresponding patch file [here](https://github.com/CanCLID/rime-cantonese-schemes).
+## Romanization Scheme & Related Tools
 
-**Demo**
+- This schema **exclusively** uses the _LSHK Jyutping Romanization Scheme_ (**粵拼**):
+  - [Jyutping Official Guide (jyutping.org)](https://www.jyutping.org/en/jyutping/)
+  - [LSHK Jyutping Page](https://www.lshk.org/jyutping)
+  - [Jyutping on Wikipedia](https://en.wikipedia.org/wiki/Jyutping)
+- IPA display in `jyut6ping3_ipa` follows Bauer, Robert S., and Paul K. Benedict. _Modern Cantonese Phonology_. Berlin: Mouton de Gruyter, 1997 (Section 1.3 _Cantonese rimes_, pp. 48–92).
+- Patches for other Cantonese romanization schemes (Yale, EduHK, Sidney Lau, etc.): [`CanCLID/rime-cantonese-schemes`](https://github.com/CanCLID/rime-cantonese-schemes)
+- Typesetting & conversion tools for multiple romanization schemes: [`CanCLID/rime-cantonese-schemes-editor`](https://github.com/CanCLID/rime-cantonese-schemes-editor)
 
-| Jyutping                   | Jyutping (IPA version)    |
-| -------------------------- | ------------------------- |
-| ![示例 1](./demo/tone.gif) | ![示例 2](./demo/ipa.gif) |
+---
 
-- Please find the typesetting tools for other romanization schemes here: [`CanCLID/rime-cantonese-schemes-editor`](https://github.com/CanCLID/rime-cantonese-schemes-editor)
+## Usage Guide
 
-## Instructions
+### 1. Tone Input
 
-### Tonal markers
+Tone markers are optional during normal typing, and can be entered with <kbd>v</kbd>, <kbd>x</kbd>, and <kbd>q</kbd> whenever you want to narrow down candidates:
 
-While tone markers are not obligatory for typing characters, you may use the following keystrokes to specify the tone to disambiguate:
+| Tone | Contour | Key | Input Example | Output |
+| :--- | :--- | :---: | :--- | :--- |
+| Tone 1 | High level / High checked | <kbd>v</kbd> | `siv` / `sikv` | 詩 / 色 |
+| Tone 2 | High rising | <kbd>x</kbd> | `six` | 史 |
+| Tone 3 | Mid level / Mid checked | <kbd>q</kbd> | `siq` / `sekq` | 試 / 錫 |
+| Tone 4 | Low falling | <kbd>vv</kbd> | `sivv` | 時 |
+| Tone 5 | Low rising | <kbd>xx</kbd> | `sixx` | 市 |
+| Tone 6 | Low level / Low checked | <kbd>qq</kbd> | `siqq` / `sikqq` | 事 / 食 |
 
-1. v: High level, e.g. `siv` → 詩; High level checked, e.g. `sikv` → 色
-2. x: Medium rising, e.g. `six` → 史
-3. q: Medium level, e.g. `siq`→ 試; Medium level checked, e.g. `sekq` → 錫
-4. vv: Low falling, e.g. `sivv` → 時
-5. xx: Low rising, e.g. `sixx` → 市
-6. qq: Low level, e.g. `siqq`→ 事; Low level checked, e.g. `sikqq` → 食
+### 2. Regional Character Standards
 
-### Fuzzy input
+Press <kbd>Ctrl</kbd> + <kbd>`</kbd> to switch among four character glyph standards at any time:
 
-This schema **does not support by default** any fuzzy or 'lazy' pronunciations, i.e. pairs like **n-/l-** and **&empty;-/ng-** are contrastive. If you want the schema to accommodate for fuzzy pronunciations, uncomment the relevant lines under the `speller/algebra:` section in the schema file. e.g. If you want the input method to support the **n-/l-** → **l-** merger, use:
+- **Hong Kong Traditional (`香港傳統漢字`)** — default (`reset: 1`)
+- **OpenCC Traditional (`傳統漢字`)** — etymological traditional baseline (`reset: 0`)
+- **Taiwan Traditional (`臺灣傳統漢字`)** (`reset: 2`)
+- **Mainland Simplified (`大陆简化汉字`)** (`reset: 3`)
+
+### 3. Reverse Lookup
+
+Look up the Cantonese Jyutping reading of unfamiliar characters using any of the built-in reverse-lookup prefixes:
+
+| Reverse Lookup Method | Prefix Key | Notes |
+| :--- | :---: | :--- |
+| Putonghua Pinyin | <kbd>`</kbd> | Built-in `luna_pinyin` lookup |
+| [Loengfan (粵語兩分)](https://github.com/CanCLID/rime-loengfan) | <kbd>r</kbd> | Two-part radical decomposition |
+| Stroke Order | <kbd>x</kbd> | `h` (一), `s` (丨), `p` (丿), `n` (丶), `z` (乙) |
+| Cangjie (5th Gen) | <kbd>v</kbd> | Full Cangjie code |
+| Quick / Sucheng (5th Gen) | <kbd>q</kbd> | First + last Cangjie code |
+
+### 4. Fuzzy Pronunciation Support
+
+Fuzzy / merged pronunciations are **disabled by default** (pairs such as `n-/l-`, `ng-/∅-`, `gw-/g-`, `-n/-ng`, and `-t/-k` remain contrastive). To enable specific mergers, uncomment the corresponding lines under `speller/algebra:` in `jyut6ping3.schema.yaml` and redeploy:
 
 ```yaml
-# 取消下行註釋, 支援 n- 併入 l- , 如「你」讀若「理」
+# Uncomment to allow l- for initial n- (e.g. typing "lei hou" for 你好 "nei5 hou2")
 - derive/^n(?!g)/l/
 ```
 
-and redeploy. Then voila, `lei hou` will now be recognized internally as 'nei hou'.
+### 5. Emoji Input
 
-### Regional Character Variations
-
-This schema uses the OpenCC standard character set by default--coded as「傳統漢字」in the file. If you want to switch over to the Hong Kong, Taiwanese or Mainland Chinese standard, click <kbd>Ctrl</kbd> + <kbd>`</kbd> and choose the relevant standard from the options list.
-
-### Emoji input
-
-Click <kbd>Ctrl</kbd> + <kbd>`</kbd> and then <kbd>2</kbd> to access the settings menu. Then, from the menu, choose 「有 Emoji」 to enable emoji input - doing so will allow the system to recognize and convert certain Chinese words into their corresponding emoji icons.
-
-The full list of emoji icons can be found on [rime-emoji-cantonese](https://github.com/rime/rime-emoji-cantonese) .
-
-Please use the following snippet under `switches` in `jyut6ping3.schema.yaml` to permanently enable emoji input.
+Press <kbd>Ctrl</kbd> + <kbd>`</kbd> and choose 「有 Emoji」 to enable Cantonese emoji candidates (powered by [rime-emoji-cantonese](https://github.com/rime/rime-emoji-cantonese)). To enable emoji permanently, set `reset: 1` under `emoji_cantonese_suggestion` in `jyut6ping3.schema.yaml`:
 
 ```yaml
 - name: emoji_cantonese_suggestion
-  # 取消下行註釋，預設啓動 emoji (i.e. uncomment the next line to permanently enable emoji input)
   reset: 1
-  states: [冇 Emoji, 有 Emoji]
+  states: [ 冇 Emoji, 有 Emoji ]
 ```
 
-### Next-word prediction
+### 6. Next-Word Prediction
 
-This schema includes a Cantonese next-word prediction database (`predict-cantonese.db`), which is **disabled by default** so the candidate menu does not pop up automatically after committing a word. You can toggle it at any time via <kbd>Ctrl</kbd> + <kbd>`</kbd> and selecting 「開啓聯想詞」.
-
-To enable next-word prediction by default, set `reset: 1` under the `prediction` switch in `jyut6ping3.schema.yaml`:
+This schema includes a Cantonese next-word prediction database (`predict-cantonese.db`), which is **disabled by default** so the candidate menu does not pop up automatically after committing a word. Toggle it anytime via <kbd>Ctrl</kbd> + <kbd>`</kbd> → 「開啓聯想詞」, or enable it by default in `jyut6ping3.schema.yaml`:
 
 ```yaml
 - name: prediction
@@ -94,29 +126,19 @@ To enable next-word prediction by default, set `reset: 1` under the `prediction`
   reset: 1
 ```
 
-### Reverse lookup
+### 7. Special Symbols
 
-This schema also allows the user to lookup Cantonese words with Putonghua Pinyin, [Loengfan](https://github.com/CanCLID/rime-loengfan), stroke order, Cangjie, and Quick code. Click the following button in edit mode to enable the respective reverse lookup option:
-
-- Putonghua: <kbd>`</kbd>
-- Loengfan: <kbd>r</kbd>
-- Stroke order: <kbd>x</kbd>
-- Cangjie (5th gen): <kbd>v</kbd>
-- Quick (5th gen): <kbd>q</kbd>
-
-### Special symbols
-
-You can also insert special symbols by <kbd>/</kbd> + `symbol code`.
-
-The complete list of symbols (and their codes) can be found in the two files below:
+Type <kbd>/</kbd> + `symbol code` to insert special symbols. Full symbol tables:
 
 - [`symbols.yaml`](https://github.com/rime/rime-prelude/blob/master/symbols.yaml)
 - [`symbols_cantonese.yaml`](symbols_cantonese.yaml)
 
-## Dictionary Data Source
+---
 
-Please find the detailed description in the [Wiki](https://github.com/rime/rime-cantonese/wiki).
+## Dictionary Data Sources
 
-## Contribution
+Upstream lexical data is maintained in [`CanCLID/rime-cantonese-upstream`](https://github.com/CanCLID/rime-cantonese-upstream). See the repository [Wiki](https://github.com/rime/rime-cantonese/wiki) for phonological conventions and source references.
 
-We welcome all forms of contributions. Feel free to leave us a [GitHub issue (or pull request)](https://github.com/rime/rime-cantonese/issues), or a message in our [Telegram group](https://t.me/rime_cantonese) if you find any bug or have any suggestion in general.
+## Contributing
+
+Contributions of all kinds are welcome! Feel free to open an [issue or pull request](https://github.com/rime/rime-cantonese/issues), or join our [Telegram group](https://t.me/rime_cantonese) to report issues and share suggestions.

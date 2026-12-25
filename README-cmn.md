@@ -1,94 +1,125 @@
 [粵語](README.md) | [English](README-en.md)
 
-<div lang="cmn">
-
-<h1 align="center">Rime 粵語拼音方案</h1>
+<h1 align="center">中州韻輸入法粵語拼音方案</h1>
 
 <p align="center">
-<a href="https://github.com/rime/rime-cantonese/issues"><img src="https://img.shields.io/badge/%E6%AD%A1%E8%BF%8E-%E5%8F%83%E8%88%87%E8%B2%A2%E7%8D%BB-1dd3b0?style=for-the-badge&logo=github"/></a>
-<a href="https://github.com/rime/rime-cantonese/releases"><img src="https://img.shields.io/github/v/release/rime/rime-cantonese?color=38618c&label=%E7%A9%A9%E5%AE%9A%E7%99%BC%E4%BD%88%E7%89%88%E6%9C%AC&style=for-the-badge"/></a>
-<img alt="GitHub Workflow Status" src="https://img.shields.io/github/actions/workflow/status/rime/rime-cantonese/package.yml?label=%E5%B0%81%E8%A3%9D%E7%A8%8B%E5%BC%8F&logo=github&style=for-the-badge">
+  <a href="https://www.jyutping.org/"><img src="https://img.shields.io/badge/%E7%B2%B5%E6%8B%BC-Jyutping-1678d3?style=for-the-badge" alt="Jyutping"/></a>
+  <a href="https://github.com/rime/rime-cantonese/releases"><img src="https://img.shields.io/github/v/release/rime/rime-cantonese?color=1368ba&label=%E7%A9%A9%E5%AE%9A%E7%99%BC%E4%BD%88%E7%89%88%E6%9C%AC&style=for-the-badge" alt="Release"/></a>
+  <a href="https://github.com/rime/rime-cantonese/actions/workflows/deploy-test.yml"><img alt="編譯測試" src="https://img.shields.io/github/actions/workflow/status/rime/rime-cantonese/deploy-test.yml?label=%E7%B7%A8%E8%AD%AF%E6%B8%AC%E8%A9%A6&logo=github&style=for-the-badge"/></a>
+  <a href="https://github.com/rime/rime-cantonese/issues"><img src="https://img.shields.io/badge/%E6%AD%A1%E8%BF%8E-%E5%8F%83%E8%88%87%E8%B2%A2%E7%8D%BB-1dd3b0?style=for-the-badge&logo=github" alt="Contributions Welcome"/></a>
+</p>
 
-本項目由「粵語計算語言學基礎建設組」([@CanCLID](https://github.com/CanCLID)) 開發及維護，主體部分循「[共享創意-署名-4.0 國際](http://creativecommons.org/licenses/by/4.0/)」協議發佈，`jyut6ping3.maps` 循「[開放資料庫授權-1.0](https://opendatacommons.org/licenses/odbl/)」協議發佈。
+<p align="center">
+  本項目由「粵語計算語言學基礎建設組」（<a href="https://github.com/CanCLID">@CanCLID</a>）開發及維護，全庫循「<a href="https://creativecommons.org/licenses/by/4.0/">共享創意-署名 4.0 國際（CC BY 4.0）</a>」協議發佈。
+</p>
 
-<p align="center"><a href="https://jyutping.net"><img src="https://github.com/user-attachments/assets/aa3833a0-f520-46dd-823f-d0e4300f76a6"/></a></p>
+<p align="center">
+  <a href="https://jyutping.net"><img src="https://github.com/user-attachments/assets/aa3833a0-f520-46dd-823f-d0e4300f76a6" alt="jyutping.net 一鍵下載粵拼輸入法"/></a>
+</p>
 
-如有問題，歡迎加入下述 [Telegram 交流組](https://t.me/rime_cantonese)尋求協助。
+<p align="center">
+  <b>碼表收音收字問題反饋</b>：
+  <a href="https://forms.gle/83cVEAiahr9wjyyq6"><img src="https://img.shields.io/badge/Google_Form-1678d3?style=flat-square&logo=google&logoColor=white" alt="Google Form"/></a>
+  <a href="https://wj.qq.com/s2/7613837/0794"><img src="https://img.shields.io/badge/%E9%A8%B0%E8%A8%8A%E5%95%8F%E5%8D%B7-07c160?style=flat-square" alt="騰訊問卷"/></a>
+  &nbsp;｜&nbsp;
+  <b>Telegram 交流組</b>：
+  <a href="https://t.me/rime_cantonese"><img src="https://img.shields.io/badge/t.me%2Frime__cantonese-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/></a>
+</p>
+
+> [!WARNING]
+> **macOS 用户請注意**：若透過鼠鬚管（Squirrel）內置更新功能升級，更新後會恢復為預設普通話輸入而失去粵語方案。請前往 [Releases 發佈頁](https://github.com/rime/rime-cantonese/releases) 或 [jyutping.net](https://jyutping.net) 下載粵拼安裝包重新安裝一次；重裝前**無需**卸載舊版，安裝完成後**註銷並重新登入**即可使用。
 
 ---
 
-配方：℞ `cantonese`
+## 打字演示
 
-`jyut6ping3` 是聲調顯示版方案，`jyut6ping3_ipa` 是 IPA 顯示版方案。
+配方內置兩套方案：**`jyut6ping3`**（粵拼聲調數字顯示版）與 **`jyut6ping3_ipa`**（國際音標 IPA 顯示版）。按 <kbd>空格</kbd> 上屏漢字，按 <kbd>Ctrl</kbd> + <kbd>Enter</kbd> 可直接上屏粵拼或 IPA 音標。
 
-**碼表收音收字詞條問題反饋**：[![Google Form](https://img.shields.io/badge/Google_Form-white?style=flat-square&logo=google)](https://forms.gle/83cVEAiahr9wjyyq6) [![騰訊問卷](https://img.shields.io/badge/%E9%A8%B0%E8%A8%8A%E5%95%8F%E5%8D%B7-brightgreen?style=flat-square)](https://wj.qq.com/s2/7613837/0794)
+| 粵語拼音（`jyut6ping3`） | 粵語拼音・IPA 版（`jyut6ping3_ipa`） |
+| :---: | :---: |
+| <img src="./demo/tone.svg" alt="粵語拼音聲調版打字演示" width="400"/> | <img src="./demo/ipa.svg" alt="粵語拼音 IPA 音標版打字演示" width="400"/> |
 
-**Telegram 用户交流組**：[![t.me/rime_cantonese](https://img.shields.io/badge/rime_cantonese-blue?style=flat-square&logo=telegram)](https://t.me/rime_cantonese)
+## 快速安裝
 
-**拼音方案**
+| 平台／方式 | 安裝方法 |
+| :--- | :--- |
+| **Windows / macOS 一鍵安裝包** | 前往 [**jyutping.net**](https://jyutping.net) 或 [**GitHub Releases**](https://github.com/rime/rime-cantonese/releases) 下載預置粵拼的小狼毫（Weasel `.exe`）或鼠鬚管（Squirrel `.pkg`）安裝包 |
+| **東風破（`plum`）配方** | 配方名稱：℞ **`cantonese`**（執行 `bash rime-install cantonese`） |
+| **Debian / Ubuntu** | `sudo apt install ibus-rime rime-data-jyut6ping3`（或搭配 `fcitx5-rime`） |
+| **Arch Linux** | `sudo pacman -S rime-cantonese` |
+
+## 拼音方案與延伸工具
 
 - 本方案**僅**支援「香港語言學學會粵語拼音方案」（簡稱「**粵拼**」）：
-  - [Jyutping 粵拼 | lshk](https://www.lshk.org/jyutping)
-  - [粵拼：香港語言學學會粵語拼音方案](https://www.jyutping.org/jyutping/)
-  - [香港語言學學會粵語拼音方案](https://zh.wikipedia.org/wiki/香港語言學學會粵語拼音方案)
-- 分歧拼音方案補丁：詳情請參閱 [`CanCLID/rime-cantonese-schemes`](https://github.com/CanCLID/rime-cantonese-schemes)。
+  - [粵拼 Jyutping 官方網站（jyutping.org）](https://www.jyutping.org/)
+  - [香港語言學學會粵拼介紹（lshk.org）](https://www.lshk.org/jyutping)
+  - [香港語言學學會粵語拼音方案（維基百科）](https://zh.wikipedia.org/wiki/%E9%A6%99%E6%B8%AF%E8%AA%9E%E8%A8%80%E5%AD%B8%E5%AD%B8%E6%9C%83%E7%B2%B5%E8%AA%9E%E6%8B%BC%E9%9F%B3%E6%96%B9%E6%A1%88)
+- `jyut6ping3_ipa` 音標轉寫以 Bauer, Robert S., and Paul K. Benedict. _Modern Cantonese Phonology_. Berlin: Mouton de Gruyter, 1997 為準（詳見 Section 1.3 _Cantonese rimes_, pp. 48–92）。
+- 分歧粵語拼音方案（耶魯、教院、劉錫祥等）補丁：[`CanCLID/rime-cantonese-schemes`](https://github.com/CanCLID/rime-cantonese-schemes)
+- 分歧拼音方案對照與排版工具：[`CanCLID/rime-cantonese-schemes-editor`](https://github.com/CanCLID/rime-cantonese-schemes-editor)
 
-**演示**
-
-| 粵語拼音                   | 粵語拼音（IPA 版）        |
-| -------------------------- | ------------------------- |
-| ![聲調版](./demo/tone.gif) | ![IPA 版](./demo/ipa.gif) |
-
-- 分歧拼音方案排版工具：[`CanCLID/rime-cantonese-schemes-editor`](https://github.com/CanCLID/rime-cantonese-schemes-editor)
+---
 
 ## 使用說明
 
-### 聲調輸入
+### 1. 聲調輸入
 
-輸入時可忽略聲調，也可按照下列鍵位輸入：
+日常輸入可忽略聲調；如需輸入聲調縮小候選範圍，可使用 <kbd>v</kbd>、<kbd>x</kbd>、<kbd>q</kbd>：
 
-1. v：陰平，打 `siv` 輸出「詩」；上陰入，打 `sikv` 輸出「色」
-2. x：陰上，打 `six` 輸出「史」
-3. q：陰去，打 `siq` 輸出「試」；下陰入，打 `sekq` 輸出「錫」
-4. vv：陽平，打 `sivv` 輸出「時」
-5. xx：陽上，打 `sixx` 輸出「市」
-6. qq：陽去，打 `siqq` 輸出「事」；陽入，打 `sikqq` 輸出「食」
+| 聲調 | 調類 | 按鍵 | 輸入示例 | 輸出結果 |
+| :--- | :--- | :---: | :--- | :--- |
+| 第 1 聲 | 陰平／上陰入 | <kbd>v</kbd> | `siv` / `sikv` | 詩 / 色 |
+| 第 2 聲 | 陰上 | <kbd>x</kbd> | `six` | 史 |
+| 第 3 聲 | 陰去／下陰入 | <kbd>q</kbd> | `siq` / `sekq` | 試 / 錫 |
+| 第 4 聲 | 陽平 | <kbd>vv</kbd> | `sivv` | 時 |
+| 第 5 聲 | 陽上 | <kbd>xx</kbd> | `sixx` | 市 |
+| 第 6 聲 | 陽去／陽入 | <kbd>qq</kbd> | `siqq` / `sikqq` | 事 / 食 |
 
-### 添加模糊音支援
+### 2. 用字標準切換
 
-本方案預設**不支援**任何模糊音或懶音，即區分 n-/l-, &empty;-/ng- 等常見懶音。若要啓用模糊音，先打開 `jyut6ping3.schema.yaml` ，取消 `speller/algebra:` 相應代碼的註釋（刪除前置 `#` 號）。例如想支援 n-/l- 不分，`speller/algebra:` 相應行數應改爲：
+按 <kbd>Ctrl</kbd> + <kbd>`</kbd> 打開方案選單，可隨時切換四種漢字字形標準：
+
+- **香港傳統漢字**（預設，`reset: 1`）
+- **傳統漢字**（OpenCC 標準字形，`reset: 0`）
+- **臺灣傳統漢字**（`reset: 2`）
+- **大陆简化汉字**（`reset: 3`）
+
+### 3. 反查讀音
+
+遇到不認識讀音的漢字時，可按以下引導鍵反查粵拼讀音：
+
+| 反查方式 | 引導鍵 | 備註 |
+| :--- | :---: | :--- |
+| 普通話拼音 | <kbd>`</kbd> | 內置朙月拼音反查 |
+| [粵語兩分](https://github.com/CanCLID/rime-loengfan) | <kbd>r</kbd> | 首尾兩部分拆字查音 |
+| 筆畫 | <kbd>x</kbd> | `h` 橫、`s` 豎、`p` 撇、`n` 點、`z` 折 |
+| 倉頡五代 | <kbd>v</kbd> | 完整倉頡碼反查 |
+| 速成五代 | <kbd>q</kbd> | 首尾倉頡碼反查 |
+
+### 4. 添加模糊音支援
+
+本方案預設**不開啓**任何模糊音或懶音（嚴格區分 `n-/l-`、`ng-/∅-`、`gw-/g-`、`-n/-ng`、`-t/-k` 等）。若要啓用模糊音，請打開 `jyut6ping3.schema.yaml`，取消 `speller/algebra:` 相應代碼的註釋（刪除前置 `#` 號）後重新部署。例如支援 `n-` 併入 `l-`：
 
 ```yaml
-# 取消下行註釋，支援 n- 併入 l- ，如「你」讀若「理」
+# 取消下行註釋，支援泥來合流： n- 併入 l- ，如「你」讀若「理」
 - derive/^n(?!g)/l/
 ```
 
-然後重新部署，試一下打 lei hou，可以看到也能輸出「你好」了。
+重新部署後，輸入 `lei hou` 即可輸出「你好」。
 
-### 用字標準切換
+### 5. Emoji 輸入
 
-本方案預設採用 OpenCC 用字標準（選單中顯示為「傳統漢字」）。也支援**香港傳統漢字**、**臺灣傳統漢字**和**大陆简化汉字**。要切換用字標準，請按 <kbd>Ctrl</kbd> + <kbd>`</kbd> 然後在菜單中選擇希望使用的用字標準。
-
-### Emoji 輸入
-
-按 <kbd>Ctrl</kbd> + <kbd>`</kbd> 打開菜單，然後點擊 <kbd>2</kbd>，選擇「有 Emoji」，即可啓用 emoji——當你輸入一個中文詞，選字表即會出現相應的 emoji 符號。
-
-emoji 碼表請見 [rime-emoji-cantonese](https://github.com/rime/rime-emoji-cantonese) 。
-
-如果想永久啓用 emoji，可以把 `jyut6ping3.schema.yaml` 中的 `switches` 修改爲：
+按 <kbd>Ctrl</kbd> + <kbd>`</kbd> 打開選單並選擇「有 Emoji」即可啓用（碼表見 [rime-emoji-cantonese](https://github.com/rime/rime-emoji-cantonese)）。如需永久預設開啓，可在 `jyut6ping3.schema.yaml` 中將 `emoji_cantonese_suggestion` 設爲 `reset: 1`：
 
 ```yaml
 - name: emoji_cantonese_suggestion
-  # 取消下行註釋，預設啓動 emoji
   reset: 1
-  states: [冇 Emoji, 有 Emoji]
+  states: [ 冇 Emoji, 有 Emoji ]
 ```
 
-### 聯想詞輸入
+### 6. 聯想詞輸入
 
-本方案內置基於粵語口語語料訓練的聯想詞庫（`predict-cantonese.db`），預設為**關閉**狀態（避免上屏後自動彈出候選面板）。如需臨時開啓，可按 <kbd>Ctrl</kbd> + <kbd>`</kbd> 打開菜單並選擇「開啓聯想詞」。
-
-如果想永久預設開啓聯想詞，可將 `jyut6ping3.schema.yaml` 中 `switches` 的 `prediction` 改爲 `reset: 1`：
+本方案內置基於粵語口語語料訓練的聯想詞庫（`predict-cantonese.db`），預設為**關閉**狀態（避免上屏後自動彈出候選面板）。如需臨時開啓，可按 <kbd>Ctrl</kbd> + <kbd>`</kbd> 打開選單並選擇「開啓聯想詞」；若想永久預設開啓，可將 `jyut6ping3.schema.yaml` 中 `switches` 的 `prediction` 改爲 `reset: 1`：
 
 ```yaml
 - name: prediction
@@ -96,31 +127,19 @@ emoji 碼表請見 [rime-emoji-cantonese](https://github.com/rime/rime-emoji-can
   reset: 1
 ```
 
-### 反查
+### 7. 特殊符號輸入
 
-本方案支援普通話、[粵語兩分](https://github.com/CanCLID/rime-loengfan)、筆畫、倉頡、速成反查，反查鍵：
-
-- 普通話：<kbd>`</kbd>
-- 粵語兩分：<kbd>r</kbd>
-- 筆畫：<kbd>x</kbd>
-- 倉頡五代：<kbd>v</kbd>
-- 速成五代：<kbd>q</kbd>
-
-### 特殊符號輸入
-
-本方案支持特殊符號輸入，輸入方法爲 <kbd>/</kbd> + 符號代碼。
-
-符號代碼請見：
+輸入 <kbd>/</kbd> + 符號代碼即可輸入特殊符號，完整代碼表請見：
 
 - [`symbols.yaml`](https://github.com/rime/rime-prelude/blob/master/symbols.yaml)
 - [`symbols_cantonese.yaml`](symbols_cantonese.yaml)
 
+---
+
 ## 字音及詞庫資料來源
 
-見本倉庫 [Wiki](https://github.com/rime/rime-cantonese/wiki)。
+上游詞庫位於 [`CanCLID/rime-cantonese-upstream`](https://github.com/CanCLID/rime-cantonese-upstream)，詳細收音原則與文獻來源請參閱本倉庫 [Wiki](https://github.com/rime/rime-cantonese/wiki)。
 
 ## 貢獻指南
 
-若有任何修改意見，或希望參與本項目，可以直接[在 issue 分頁中提出](https://github.com/rime/rime-cantonese/issues)，也可以在上述 [Telegram 交流組](https://t.me/rime_cantonese)中直接反饋意見。
-
-</div>
+若有任何修改意見或希望參與本項目，歡迎直接[提交 Issue 或 Pull Request](https://github.com/rime/rime-cantonese/issues)，也可加入 [Telegram 交流組](https://t.me/rime_cantonese)直接交流反饋。

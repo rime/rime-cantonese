@@ -194,8 +194,6 @@ def main() -> int:
         ('jyut6ping3.chars.dict.yaml', 'chars'),
         ('jyut6ping3.words.dict.yaml', 'words'),
         ('jyut6ping3.lettered.dict.yaml', 'lettered'),
-        ('jyut6ping3.phrase.dict.yaml', 'word_only'),
-        ('jyut6ping3.maps.dict.yaml', 'word_only'),
     ]
 
     total_errors = 0

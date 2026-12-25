@@ -2,9 +2,7 @@ import sys
 from datetime import datetime
 import pytz
 from os.path import basename, isfile, join
-import re
 from glob import iglob
-import sys
 from operator import itemgetter
 from itertools import chain, product
 from bracket_expand import bracket_expand, punct_expand
@@ -63,13 +61,13 @@ with open('jyut6ping3.chars.dict.yaml', 'w', encoding='utf-8') as f:
         line = (char, jyutping, pron_rank) if pron_rank else (char, jyutping)
         print(*line, sep='\t', file=f)
 
-# word
+# word (pure-Han lexicons: word.csv, phrase.csv, proper_nouns.csv)
 
 include_cols = ['char', 'jyutping']
 words_list = []
 
 for filename in iglob(join(upstream_dir, '*.csv')):
-    if basename(filename) != 'char.csv':
+    if basename(filename) not in ('char.csv', 'lettered.csv'):
         with open(filename, encoding='utf-8') as f:
             cols = next(f).rstrip('\n').split(',')
             if all(col in cols for col in include_cols):
@@ -86,38 +84,23 @@ with open('jyut6ping3.words.dict.yaml', 'w', encoding='utf-8') as f:
             print(*line, sep='\t', file=f)
             prev_line = line
 
-# prune word-only shadow duplicates in maps / phrase covered by words
+# lettered (alphanumeric & Latin-script mixed vocabulary: lettered.csv)
 
-words_surfaces = {entry[0] for entry in words_list}
+lettered_csv = join(upstream_dir, 'lettered.csv')
+if isfile(lettered_csv):
+    lettered_list = []
+    with open(lettered_csv, encoding='utf-8') as f:
+        next(f)  # skip header
+        for line in f:
+            char, jyutping, *_ = line.rstrip('\n').split(',')
+            lettered_list.append((char, jyutping))
 
-for dict_filename in ('jyut6ping3.maps.dict.yaml', 'jyut6ping3.phrase.dict.yaml'):
-    if not isfile(dict_filename):
-        continue
-    with open(dict_filename, encoding='utf-8') as f:
-        raw_lines = [ln.rstrip('\r\n') for ln in f]
-    out_lines = []
-    in_body = False
-    removed = 0
-    seen = set()
-    for raw in raw_lines:
-        if not in_body:
-            if raw.startswith('version:'):
-                raw = re.sub(r'^version:\s*".*"$', f'version: "{current_date}"', raw)
-            out_lines.append(raw)
-            if raw == '...':
-                in_body = True
-            continue
-        if not raw or raw.startswith('#'):
-            out_lines.append(raw)
-            continue
-        surf = raw.split('\t', 1)[0].strip()
-        if surf in words_surfaces or surf in seen:
-            removed += 1
-            continue
-        seen.add(surf)
-        out_lines.append(raw)
-    if removed > 0:
-        with open(dict_filename, 'w', encoding='utf-8') as f:
-            for ln in out_lines:
-                print(ln, file=f)
+    lettered_list.sort(key=sort_criteria)
 
+    with open('jyut6ping3.lettered.dict.yaml', 'w', encoding='utf-8') as f:
+        print(generate_header('lettered'), file=f)
+        prev_line = None
+        for line in lettered_list:
+            if prev_line != line:
+                print(*line, sep='\t', file=f)
+                prev_line = line

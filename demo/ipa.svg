@@ -1,0 +1,371 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 378" width="400" height="378" role="img" aria-label="粵語拼音 IPA 音標版打字演示">
+  <defs>
+    <linearGradient id="heroBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1678d3"/>
+      <stop offset="100%" stop-color="#1368ba"/>
+    </linearGradient>
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="75%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="70%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="cardShadow" x="-8%" y="-6%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="6" stdDeviation="9" flood-color="#0f2942" flood-opacity="0.18"/>
+    </filter>
+    <filter id="popShadow" x="-10%" y="-8%" width="120%" height="122%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#0f2942" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+  <style>
+    .sans{font-family:'Chiron Hei HK WS','PingFang HK','Noto Sans CJK HK','Hiragino Sans GB','Microsoft JhengHei','Segoe UI','Noto Sans',system-ui,-apple-system,'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif} .phon{font-family:'Segoe UI','SF Pro Text','Noto Sans','Helvetica Neue',Arial,sans-serif} .mono{font-family:'JetBrains Mono','SF Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace} @keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}} .blink{animation:blink 0.9s step-end infinite} @keyframes mpos{0%{transform:translateY(0)}47.63%{transform:translateY(38px)}81.56%{transform:translateY(0)}100%{transform:translateY(0)}} .mwrap{animation:mpos 9.49s step-end infinite} @keyframes mn0{0%{opacity:0} 5.06%{opacity:1} 7.48%{opacity:0} 47.63%{opacity:1} 50.05%{opacity:0} 100%{opacity:0}} .mn0{opacity:0;animation:mn0 9.49s step-end infinite} @keyframes mn1{0%{opacity:0} 7.48%{opacity:1} 11.49%{opacity:0} 50.05%{opacity:1} 54.06%{opacity:0} 100%{opacity:0}} .mn1{opacity:0;animation:mn1 9.49s step-end infinite} @keyframes mn2{0%{opacity:0} 11.49%{opacity:1} 14.12%{opacity:0} 54.06%{opacity:1} 56.69%{opacity:0} 100%{opacity:0}} .mn2{opacity:0;animation:mn2 9.49s step-end infinite} @keyframes mn3{0%{opacity:0} 14.12%{opacity:1} 16.65%{opacity:0} 56.69%{opacity:1} 59.22%{opacity:0} 100%{opacity:0}} .mn3{opacity:0;animation:mn3 9.49s step-end infinite} @keyframes mn4{0%{opacity:0} 16.65%{opacity:1} 19.81%{opacity:0} 59.22%{opacity:1} 62.38%{opacity:0} 100%{opacity:0}} .mn4{opacity:0;animation:mn4 9.49s step-end infinite} @keyframes mn5{0%{opacity:0} 19.81%{opacity:1} 21.92%{opacity:0} 62.38%{opacity:1} 64.49%{opacity:0} 100%{opacity:0}} .mn5{opacity:0;animation:mn5 9.49s step-end infinite} @keyframes mn6{0%{opacity:0} 21.92%{opacity:1} 24.03%{opacity:0} 64.49%{opacity:1} 66.60%{opacity:0} 100%{opacity:0}} .mn6{opacity:0;animation:mn6 9.49s step-end infinite} @keyframes mn7{0%{opacity:0} 24.03%{opacity:1} 25.92%{opacity:0} 66.60%{opacity:1} 68.49%{opacity:0} 100%{opacity:0}} .mn7{opacity:0;animation:mn7 9.49s step-end infinite} @keyframes mn8{0%{opacity:0} 25.92%{opacity:1} 28.66%{opacity:0} 68.49%{opacity:1} 71.23%{opacity:0} 100%{opacity:0}} .mn8{opacity:0;animation:mn8 9.49s step-end infinite} @keyframes mn9{0%{opacity:0} 28.66%{opacity:1} 37.72%{opacity:0} 71.23%{opacity:1} 81.56%{opacity:0} 100%{opacity:0}} .mn9{opacity:0;animation:mn9 9.49s step-end infinite} @keyframes ed0{0%{opacity:1} 5.06%{opacity:0} 100%{opacity:0}} .ed0{opacity:0;animation:ed0 9.49s step-end infinite} @keyframes ed1{0%{opacity:0} 5.06%{opacity:1} 7.48%{opacity:0} 100%{opacity:0}} .ed1{opacity:0;animation:ed1 9.49s step-end infinite} @keyframes ed2{0%{opacity:0} 7.48%{opacity:1} 9.17%{opacity:0} 100%{opacity:0}} .ed2{opacity:0;animation:ed2 9.49s step-end infinite} @keyframes ed3{0%{opacity:0} 9.17%{opacity:1} 11.49%{opacity:0} 100%{opacity:0}} .ed3{opacity:0;animation:ed3 9.49s step-end infinite} @keyframes ed4{0%{opacity:0} 11.49%{opacity:1} 14.12%{opacity:0} 100%{opacity:0}} .ed4{opacity:0;animation:ed4 9.49s step-end infinite} @keyframes ed5{0%{opacity:0} 14.12%{opacity:1} 16.65%{opacity:0} 100%{opacity:0}} .ed5{opacity:0;animation:ed5 9.49s step-end infinite} @keyframes ed6{0%{opacity:0} 16.65%{opacity:1} 19.81%{opacity:0} 100%{opacity:0}} .ed6{opacity:0;animation:ed6 9.49s step-end infinite} @keyframes ed7{0%{opacity:0} 19.81%{opacity:1} 21.92%{opacity:0} 100%{opacity:0}} .ed7{opacity:0;animation:ed7 9.49s step-end infinite} @keyframes ed8{0%{opacity:0} 21.92%{opacity:1} 24.03%{opacity:0} 100%{opacity:0}} .ed8{opacity:0;animation:ed8 9.49s step-end infinite} @keyframes ed9{0%{opacity:0} 24.03%{opacity:1} 25.92%{opacity:0} 100%{opacity:0}} .ed9{opacity:0;animation:ed9 9.49s step-end infinite} @keyframes ed10{0%{opacity:0} 25.92%{opacity:1} 28.66%{opacity:0} 100%{opacity:0}} .ed10{opacity:0;animation:ed10 9.49s step-end infinite} @keyframes ed11{0%{opacity:0} 28.66%{opacity:1} 37.72%{opacity:0} 100%{opacity:0}} .ed11{opacity:0;animation:ed11 9.49s step-end infinite} @keyframes ed12{0%{opacity:0} 37.72%{opacity:1} 42.15%{opacity:0} 100%{opacity:0}} .ed12{opacity:0;animation:ed12 9.49s step-end infinite} @keyframes ed13{0%{opacity:0} 42.15%{opacity:1} 47.63%{opacity:0} 100%{opacity:0}} .ed13{opacity:0;animation:ed13 9.49s step-end infinite} @keyframes ed14{0%{opacity:0} 47.63%{opacity:1} 50.05%{opacity:0} 100%{opacity:0}} .ed14{opacity:0;animation:ed14 9.49s step-end infinite} @keyframes ed15{0%{opacity:0} 50.05%{opacity:1} 51.74%{opacity:0} 100%{opacity:0}} .ed15{opacity:0;animation:ed15 9.49s step-end infinite} @keyframes ed16{0%{opacity:0} 51.74%{opacity:1} 54.06%{opacity:0} 100%{opacity:0}} .ed16{opacity:0;animation:ed16 9.49s step-end infinite} @keyframes ed17{0%{opacity:0} 54.06%{opacity:1} 56.69%{opacity:0} 100%{opacity:0}} .ed17{opacity:0;animation:ed17 9.49s step-end infinite} @keyframes ed18{0%{opacity:0} 56.69%{opacity:1} 59.22%{opacity:0} 100%{opacity:0}} .ed18{opacity:0;animation:ed18 9.49s step-end infinite} @keyframes ed19{0%{opacity:0} 59.22%{opacity:1} 62.38%{opacity:0} 100%{opacity:0}} .ed19{opacity:0;animation:ed19 9.49s step-end infinite} @keyframes ed20{0%{opacity:0} 62.38%{opacity:1} 64.49%{opacity:0} 100%{opacity:0}} .ed20{opacity:0;animation:ed20 9.49s step-end infinite} @keyframes ed21{0%{opacity:0} 64.49%{opacity:1} 66.60%{opacity:0} 100%{opacity:0}} .ed21{opacity:0;animation:ed21 9.49s step-end infinite} @keyframes ed22{0%{opacity:0} 66.60%{opacity:1} 68.49%{opacity:0} 100%{opacity:0}} .ed22{opacity:0;animation:ed22 9.49s step-end infinite} @keyframes ed23{0%{opacity:0} 68.49%{opacity:1} 71.23%{opacity:0} 100%{opacity:0}} .ed23{opacity:0;animation:ed23 9.49s step-end infinite} @keyframes ed24{0%{opacity:0} 71.23%{opacity:1} 81.56%{opacity:0} 100%{opacity:0}} .ed24{opacity:0;animation:ed24 9.49s step-end infinite} @keyframes ed25{0%{opacity:0} 81.56%{opacity:1} 100%{opacity:1}} .ed25{opacity:0;animation:ed25 9.49s step-end infinite} @keyframes kc0{0%{opacity:0} 31.82%{opacity:1} 37.72%{opacity:0} 100%{opacity:0}} .kc0{opacity:0;animation:kc0 9.49s step-end infinite} @keyframes kc1{0%{opacity:0} 74.39%{opacity:1} 81.56%{opacity:0} 100%{opacity:0}} .kc1{opacity:0;animation:kc1 9.49s step-end infinite} @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}.mwrap{transform:translateY(38px)!important}.mn9,.ed24,.kc1{opacity:1!important}}
+  </style>
+
+  <!-- jyutping.org Brand Blue Frame -->
+  <rect x="0" y="0" width="400" height="378" rx="20" fill="url(#heroBlue)"/>
+  <rect x="0" y="0" width="400" height="378" rx="20" fill="url(#topGlow)"/>
+
+  <!-- Clean White Typing Surface -->
+  <rect x="16" y="16" width="368" height="346" rx="15" fill="#ffffff" stroke="#dce6f0" stroke-width="1" filter="url(#cardShadow)"/>
+
+  <!-- Two-Line Typing Area -->
+  <g class="ed0">
+    <rect x="41" y="39" width="2" height="23" rx="1" fill="#1678d3" class="blink"/>
+  </g>
+  <g class="ed1">
+    <text x="40" y="57" class="phon" font-size="20" font-weight="500" fill="#0e5394">j</text>
+    <line x1="40" y1="63" x2="45.4" y2="63" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="48.4" y="39" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed2">
+    <text x="40" y="57" class="phon" font-size="20" font-weight="500" fill="#0e5394" textLength="15.6" lengthAdjust="spacing">jy</text>
+    <line x1="40" y1="63" x2="55.6" y2="63" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="58.6" y="39" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed3">
+    <text x="40" y="57" class="phon" font-size="20" font-weight="500" fill="#0e5394" textLength="22.0" lengthAdjust="spacing">jyː</text>
+    <line x1="40" y1="63" x2="62.0" y2="63" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="65.0" y="39" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed4">
+    <text x="40" y="57" class="phon" font-size="20" font-weight="500" fill="#0e5394" textLength="29.2" lengthAdjust="spacing">jyːt̚</text>
+    <line x1="40" y1="63" x2="69.2" y2="63" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="72.2" y="39" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed5">
+    <text x="40" y="57" class="phon" font-size="20" font-weight="500" fill="#0e5394" textLength="37.6" lengthAdjust="spacing">jyːt̚˧</text>
+    <line x1="40" y1="63" x2="77.6" y2="63" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="80.6" y="39" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed6">
+    <text x="40" y="57" class="phon" font-size="20" font-weight="500" fill="#0e5394" textLength="37.6" lengthAdjust="spacing">jyːt̚˨</text>
+    <line x1="40" y1="63" x2="77.6" y2="63" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="80.6" y="39" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed7">
+    <text x="40" y="57" class="phon" font-size="20" font-weight="500" fill="#0e5394" textLength="63.0" lengthAdjust="spacing">jyːt̚˨ pʰ</text>
+    <line x1="40" y1="63" x2="103.0" y2="63" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="106.0" y="39" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed8">
+    <text x="40" y="57" class="phon" font-size="20" font-weight="500" fill="#0e5394" textLength="74.6" lengthAdjust="spacing">jyːt̚˨ pʰiː</text>
+    <line x1="40" y1="63" x2="114.6" y2="63" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="117.6" y="39" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed9">
+    <text x="40" y="57" class="phon" font-size="20" font-weight="500" fill="#0e5394" textLength="87.0" lengthAdjust="spacing">jyːt̚˨ pʰiːn</text>
+    <line x1="40" y1="63" x2="127.0" y2="63" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="130.0" y="39" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed10">
+    <text x="40" y="57" class="phon" font-size="20" font-weight="500" fill="#0e5394" textLength="86.8" lengthAdjust="spacing">jyːt̚˨ pʰeŋ</text>
+    <line x1="40" y1="63" x2="126.8" y2="63" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="129.8" y="39" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed11">
+    <text x="40" y="57" class="phon" font-size="20" font-weight="500" fill="#0e5394" textLength="95.2" lengthAdjust="spacing">jyːt̚˨ pʰeŋ˧</text>
+    <line x1="40" y1="63" x2="135.2" y2="63" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="138.2" y="39" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed12">
+    <text x="40" y="58" class="sans" font-size="22" font-weight="500" fill="#0f172a">粵拼</text>
+    <rect x="86" y="39" width="2" height="23" rx="1" fill="#1678d3" class="blink"/>
+  </g>
+  <g class="ed13">
+    <text x="40" y="58" class="sans" font-size="22" font-weight="500" fill="#0f172a">粵拼</text>
+    <rect x="41.0" y="77" width="2" height="23" rx="1" fill="#1678d3" class="blink"/>
+  </g>
+  <g class="ed14">
+    <text x="40" y="58" class="sans" font-size="22" font-weight="500" fill="#0f172a">粵拼</text>
+    <text x="40.0" y="95" class="phon" font-size="20" font-weight="500" fill="#0e5394">j</text>
+    <line x1="40.0" y1="101" x2="45.4" y2="101" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="48.4" y="77" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed15">
+    <text x="40" y="58" class="sans" font-size="22" font-weight="500" fill="#0f172a">粵拼</text>
+    <text x="40.0" y="95" class="phon" font-size="20" font-weight="500" fill="#0e5394" textLength="15.6" lengthAdjust="spacing">jy</text>
+    <line x1="40.0" y1="101" x2="55.6" y2="101" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="58.6" y="77" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed16">
+    <text x="40" y="58" class="sans" font-size="22" font-weight="500" fill="#0f172a">粵拼</text>
+    <text x="40.0" y="95" class="phon" font-size="20" font-weight="500" fill="#0e5394" textLength="22.0" lengthAdjust="spacing">jyː</text>
+    <line x1="40.0" y1="101" x2="62.0" y2="101" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="65.0" y="77" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed17">
+    <text x="40" y="58" class="sans" font-size="22" font-weight="500" fill="#0f172a">粵拼</text>
+    <text x="40.0" y="95" class="phon" font-size="20" font-weight="500" fill="#0e5394" textLength="29.2" lengthAdjust="spacing">jyːt̚</text>
+    <line x1="40.0" y1="101" x2="69.2" y2="101" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="72.2" y="77" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed18">
+    <text x="40" y="58" class="sans" font-size="22" font-weight="500" fill="#0f172a">粵拼</text>
+    <text x="40.0" y="95" class="phon" font-size="20" font-weight="500" fill="#0e5394" textLength="37.6" lengthAdjust="spacing">jyːt̚˧</text>
+    <line x1="40.0" y1="101" x2="77.6" y2="101" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="80.6" y="77" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed19">
+    <text x="40" y="58" class="sans" font-size="22" font-weight="500" fill="#0f172a">粵拼</text>
+    <text x="40.0" y="95" class="phon" font-size="20" font-weight="500" fill="#0e5394" textLength="37.6" lengthAdjust="spacing">jyːt̚˨</text>
+    <line x1="40.0" y1="101" x2="77.6" y2="101" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="80.6" y="77" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed20">
+    <text x="40" y="58" class="sans" font-size="22" font-weight="500" fill="#0f172a">粵拼</text>
+    <text x="40.0" y="95" class="phon" font-size="20" font-weight="500" fill="#0e5394" textLength="63.0" lengthAdjust="spacing">jyːt̚˨ pʰ</text>
+    <line x1="40.0" y1="101" x2="103.0" y2="101" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="106.0" y="77" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed21">
+    <text x="40" y="58" class="sans" font-size="22" font-weight="500" fill="#0f172a">粵拼</text>
+    <text x="40.0" y="95" class="phon" font-size="20" font-weight="500" fill="#0e5394" textLength="74.6" lengthAdjust="spacing">jyːt̚˨ pʰiː</text>
+    <line x1="40.0" y1="101" x2="114.6" y2="101" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="117.6" y="77" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed22">
+    <text x="40" y="58" class="sans" font-size="22" font-weight="500" fill="#0f172a">粵拼</text>
+    <text x="40.0" y="95" class="phon" font-size="20" font-weight="500" fill="#0e5394" textLength="87.0" lengthAdjust="spacing">jyːt̚˨ pʰiːn</text>
+    <line x1="40.0" y1="101" x2="127.0" y2="101" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="130.0" y="77" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed23">
+    <text x="40" y="58" class="sans" font-size="22" font-weight="500" fill="#0f172a">粵拼</text>
+    <text x="40.0" y="95" class="phon" font-size="20" font-weight="500" fill="#0e5394" textLength="86.8" lengthAdjust="spacing">jyːt̚˨ pʰeŋ</text>
+    <line x1="40.0" y1="101" x2="126.8" y2="101" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="129.8" y="77" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed24">
+    <text x="40" y="58" class="sans" font-size="22" font-weight="500" fill="#0f172a">粵拼</text>
+    <text x="40.0" y="95" class="phon" font-size="20" font-weight="500" fill="#0e5394" textLength="95.2" lengthAdjust="spacing">jyːt̚˨ pʰeŋ˧</text>
+    <line x1="40.0" y1="101" x2="135.2" y2="101" stroke="#1678d3" stroke-width="2" stroke-linecap="round"/>
+    <rect x="138.2" y="77" width="2" height="23" rx="1" fill="#1678d3"/>
+  </g>
+  <g class="ed25">
+    <text x="40" y="58" class="sans" font-size="22" font-weight="500" fill="#0f172a">粵拼</text>
+    <text x="40" y="96" class="phon" font-size="20" font-weight="500" fill="#0f172a" textLength="95.2" lengthAdjust="spacing">jyːt̚˨ pʰeŋ˧</text>
+    <rect x="139.2" y="77" width="2" height="23" rx="1" fill="#1678d3" class="blink"/>
+  </g>
+
+  <!-- Floating Candidate Popup (follows Line 1 -> Line 2) -->
+  <g class="mwrap">
+    <g class="mn0">
+      <rect x="38" y="78" width="260" height="196" rx="12" fill="#ffffff" stroke="#dce6f0" stroke-width="1" filter="url(#popShadow)"/>
+      <rect x="44" y="84" width="248" height="36" rx="8" fill="#1678d3"/>
+      <text x="54" y="108" class="phon" font-size="14" font-weight="500" fill="#ffffff">1.</text>
+      <text x="76" y="108" class="sans" font-size="15.5" font-weight="600" fill="#ffffff">煦</text>
+      <text x="282" y="108" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#ffffff">jyu3</text>
+      <text x="54" y="145" class="phon" font-size="14" font-weight="500" fill="#64748b">2.</text>
+      <text x="76" y="145" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">有</text>
+      <text x="282" y="145" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jau5</text>
+      <text x="54" y="182" class="phon" font-size="14" font-weight="500" fill="#64748b">3.</text>
+      <text x="76" y="182" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">🈶️</text>
+      <text x="282" y="182" text-anchor="end" class="sans" font-size="13.5" font-weight="500" fill="#64748b">〔有〕</text>
+      <text x="54" y="219" class="phon" font-size="14" font-weight="500" fill="#64748b">4.</text>
+      <text x="76" y="219" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">也</text>
+      <text x="282" y="219" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jaa5</text>
+      <text x="54" y="256" class="phon" font-size="14" font-weight="500" fill="#64748b">5.</text>
+      <text x="76" y="256" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">要</text>
+      <text x="282" y="256" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jiu1</text>
+    </g>
+    <g class="mn1">
+      <rect x="38" y="78" width="260" height="196" rx="12" fill="#ffffff" stroke="#dce6f0" stroke-width="1" filter="url(#popShadow)"/>
+      <rect x="44" y="84" width="248" height="36" rx="8" fill="#1678d3"/>
+      <text x="54" y="108" class="phon" font-size="14" font-weight="500" fill="#ffffff">1.</text>
+      <text x="76" y="108" class="sans" font-size="15.5" font-weight="600" fill="#ffffff">煦</text>
+      <text x="282" y="108" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#ffffff">jyu3</text>
+      <text x="54" y="145" class="phon" font-size="14" font-weight="500" fill="#64748b">2.</text>
+      <text x="76" y="145" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">與</text>
+      <text x="282" y="145" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyu5</text>
+      <text x="54" y="182" class="phon" font-size="14" font-weight="500" fill="#64748b">3.</text>
+      <text x="76" y="182" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">於</text>
+      <text x="282" y="182" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyu1</text>
+      <text x="54" y="219" class="phon" font-size="14" font-weight="500" fill="#64748b">4.</text>
+      <text x="76" y="219" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">如</text>
+      <text x="282" y="219" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyu4</text>
+      <text x="54" y="256" class="phon" font-size="14" font-weight="500" fill="#64748b">5.</text>
+      <text x="76" y="256" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">魚</text>
+      <text x="282" y="256" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyu4</text>
+    </g>
+    <g class="mn2">
+      <rect x="38" y="78" width="260" height="196" rx="12" fill="#ffffff" stroke="#dce6f0" stroke-width="1" filter="url(#popShadow)"/>
+      <rect x="44" y="84" width="248" height="36" rx="8" fill="#1678d3"/>
+      <text x="54" y="108" class="phon" font-size="14" font-weight="500" fill="#ffffff">1.</text>
+      <text x="76" y="108" class="sans" font-size="15.5" font-weight="600" fill="#ffffff">月</text>
+      <text x="282" y="108" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#ffffff">jyut6</text>
+      <text x="54" y="145" class="phon" font-size="14" font-weight="500" fill="#64748b">2.</text>
+      <text x="76" y="145" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">🈷️</text>
+      <text x="282" y="145" text-anchor="end" class="sans" font-size="13.5" font-weight="500" fill="#64748b">〔月〕</text>
+      <text x="54" y="182" class="phon" font-size="14" font-weight="500" fill="#64748b">3.</text>
+      <text x="76" y="182" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">♋️</text>
+      <text x="282" y="182" text-anchor="end" class="sans" font-size="13.5" font-weight="500" fill="#64748b">〔月〕</text>
+      <text x="54" y="219" class="phon" font-size="14" font-weight="500" fill="#64748b">4.</text>
+      <text x="76" y="219" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">越</text>
+      <text x="282" y="219" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyut6</text>
+      <text x="54" y="256" class="phon" font-size="14" font-weight="500" fill="#64748b">5.</text>
+      <text x="76" y="256" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">說</text>
+      <text x="282" y="256" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyut6</text>
+    </g>
+    <g class="mn3">
+      <rect x="38" y="78" width="260" height="196" rx="12" fill="#ffffff" stroke="#dce6f0" stroke-width="1" filter="url(#popShadow)"/>
+      <rect x="44" y="84" width="248" height="36" rx="8" fill="#1678d3"/>
+      <text x="54" y="108" class="phon" font-size="14" font-weight="500" fill="#ffffff">1.</text>
+      <text x="76" y="108" class="sans" font-size="15.5" font-weight="600" fill="#ffffff">乙</text>
+      <text x="282" y="108" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#ffffff">jyut3</text>
+      <text x="54" y="145" class="phon" font-size="14" font-weight="500" fill="#64748b">2.</text>
+      <text x="76" y="145" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">釔</text>
+      <text x="282" y="145" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyut3</text>
+      <text x="54" y="182" class="phon" font-size="14" font-weight="500" fill="#64748b">3.</text>
+      <text x="76" y="182" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">乚</text>
+      <text x="282" y="182" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyut3</text>
+      <text x="54" y="219" class="phon" font-size="14" font-weight="500" fill="#64748b">4.</text>
+      <text x="76" y="219" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">鳦</text>
+      <text x="282" y="219" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyut3</text>
+      <text x="54" y="256" class="phon" font-size="14" font-weight="500" fill="#64748b">5.</text>
+      <text x="76" y="256" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">黦</text>
+      <text x="282" y="256" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyut3</text>
+    </g>
+    <g class="mn4">
+      <rect x="38" y="78" width="260" height="196" rx="12" fill="#ffffff" stroke="#dce6f0" stroke-width="1" filter="url(#popShadow)"/>
+      <rect x="44" y="84" width="248" height="36" rx="8" fill="#1678d3"/>
+      <text x="54" y="108" class="phon" font-size="14" font-weight="500" fill="#ffffff">1.</text>
+      <text x="76" y="108" class="sans" font-size="15.5" font-weight="600" fill="#ffffff">月</text>
+      <text x="282" y="108" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#ffffff">jyut6</text>
+      <text x="54" y="145" class="phon" font-size="14" font-weight="500" fill="#64748b">2.</text>
+      <text x="76" y="145" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">🈷️</text>
+      <text x="282" y="145" text-anchor="end" class="sans" font-size="13.5" font-weight="500" fill="#64748b">〔月〕</text>
+      <text x="54" y="182" class="phon" font-size="14" font-weight="500" fill="#64748b">3.</text>
+      <text x="76" y="182" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">♋️</text>
+      <text x="282" y="182" text-anchor="end" class="sans" font-size="13.5" font-weight="500" fill="#64748b">〔月〕</text>
+      <text x="54" y="219" class="phon" font-size="14" font-weight="500" fill="#64748b">4.</text>
+      <text x="76" y="219" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">越</text>
+      <text x="282" y="219" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyut6</text>
+      <text x="54" y="256" class="phon" font-size="14" font-weight="500" fill="#64748b">5.</text>
+      <text x="76" y="256" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">說</text>
+      <text x="282" y="256" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyut6</text>
+    </g>
+    <g class="mn5">
+      <rect x="38" y="78" width="260" height="196" rx="12" fill="#ffffff" stroke="#dce6f0" stroke-width="1" filter="url(#popShadow)"/>
+      <rect x="44" y="84" width="248" height="36" rx="8" fill="#1678d3"/>
+      <text x="54" y="108" class="phon" font-size="14" font-weight="500" fill="#ffffff">1.</text>
+      <text x="76" y="108" class="sans" font-size="15.5" font-weight="600" fill="#ffffff">粵拼</text>
+      <text x="282" y="108" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#ffffff">jyut6 ping3</text>
+      <text x="54" y="145" class="phon" font-size="14" font-weight="500" fill="#64748b">2.</text>
+      <text x="76" y="145" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">月票</text>
+      <text x="282" y="145" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyut6 piu3</text>
+      <text x="54" y="182" class="phon" font-size="14" font-weight="500" fill="#64748b">3.</text>
+      <text x="76" y="182" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">悅澎</text>
+      <text x="282" y="182" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyut6 paang4</text>
+      <text x="54" y="219" class="phon" font-size="14" font-weight="500" fill="#64748b">4.</text>
+      <text x="76" y="219" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">月魄</text>
+      <text x="282" y="219" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyut6 paak3</text>
+      <text x="54" y="256" class="phon" font-size="14" font-weight="500" fill="#64748b">5.</text>
+      <text x="76" y="256" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">粵鵬</text>
+      <text x="282" y="256" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyut6 paang4</text>
+    </g>
+    <g class="mn6">
+      <rect x="38" y="78" width="260" height="196" rx="12" fill="#ffffff" stroke="#dce6f0" stroke-width="1" filter="url(#popShadow)"/>
+      <rect x="44" y="84" width="248" height="36" rx="8" fill="#1678d3"/>
+      <text x="54" y="108" class="phon" font-size="14" font-weight="500" fill="#ffffff">1.</text>
+      <text x="76" y="108" class="sans" font-size="15.5" font-weight="600" fill="#ffffff">月P</text>
+      <text x="282" y="108" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#ffffff">jyut6 pi1</text>
+      <text x="54" y="145" class="phon" font-size="14" font-weight="500" fill="#64748b">2.</text>
+      <text x="76" y="145" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">月</text>
+      <text x="282" y="145" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyut6</text>
+      <text x="54" y="182" class="phon" font-size="14" font-weight="500" fill="#64748b">3.</text>
+      <text x="76" y="182" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">🈷️</text>
+      <text x="282" y="182" text-anchor="end" class="sans" font-size="13.5" font-weight="500" fill="#64748b">〔月〕</text>
+      <text x="54" y="219" class="phon" font-size="14" font-weight="500" fill="#64748b">4.</text>
+      <text x="76" y="219" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">♋️</text>
+      <text x="282" y="219" text-anchor="end" class="sans" font-size="13.5" font-weight="500" fill="#64748b">〔月〕</text>
+      <text x="54" y="256" class="phon" font-size="14" font-weight="500" fill="#64748b">5.</text>
+      <text x="76" y="256" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">越</text>
+      <text x="282" y="256" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyut6</text>
+    </g>
+    <g class="mn7">
+      <rect x="38" y="78" width="260" height="196" rx="12" fill="#ffffff" stroke="#dce6f0" stroke-width="1" filter="url(#popShadow)"/>
+      <rect x="44" y="84" width="248" height="36" rx="8" fill="#1678d3"/>
+      <text x="54" y="108" class="phon" font-size="14" font-weight="500" fill="#ffffff">1.</text>
+      <text x="76" y="108" class="sans" font-size="15.5" font-weight="600" fill="#ffffff">月便</text>
+      <text x="282" y="108" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#ffffff">jyut6 pin4</text>
+      <text x="54" y="145" class="phon" font-size="14" font-weight="500" fill="#64748b">2.</text>
+      <text x="76" y="145" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">月</text>
+      <text x="282" y="145" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyut6</text>
+      <text x="54" y="182" class="phon" font-size="14" font-weight="500" fill="#64748b">3.</text>
+      <text x="76" y="182" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">🈷️</text>
+      <text x="282" y="182" text-anchor="end" class="sans" font-size="13.5" font-weight="500" fill="#64748b">〔月〕</text>
+      <text x="54" y="219" class="phon" font-size="14" font-weight="500" fill="#64748b">4.</text>
+      <text x="76" y="219" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">♋️</text>
+      <text x="282" y="219" text-anchor="end" class="sans" font-size="13.5" font-weight="500" fill="#64748b">〔月〕</text>
+      <text x="54" y="256" class="phon" font-size="14" font-weight="500" fill="#64748b">5.</text>
+      <text x="76" y="256" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">越</text>
+      <text x="282" y="256" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyut6</text>
+    </g>
+    <g class="mn8">
+      <rect x="38" y="78" width="260" height="196" rx="12" fill="#ffffff" stroke="#dce6f0" stroke-width="1" filter="url(#popShadow)"/>
+      <rect x="44" y="84" width="248" height="36" rx="8" fill="#1678d3"/>
+      <text x="54" y="108" class="phon" font-size="14" font-weight="500" fill="#ffffff">1.</text>
+      <text x="76" y="108" class="sans" font-size="15.5" font-weight="600" fill="#ffffff">粵拼</text>
+      <text x="282" y="108" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#ffffff">jyut6 ping3</text>
+      <text x="54" y="145" class="phon" font-size="14" font-weight="500" fill="#64748b">2.</text>
+      <text x="76" y="145" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">月</text>
+      <text x="282" y="145" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyut6</text>
+      <text x="54" y="182" class="phon" font-size="14" font-weight="500" fill="#64748b">3.</text>
+      <text x="76" y="182" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">🈷️</text>
+      <text x="282" y="182" text-anchor="end" class="sans" font-size="13.5" font-weight="500" fill="#64748b">〔月〕</text>
+      <text x="54" y="219" class="phon" font-size="14" font-weight="500" fill="#64748b">4.</text>
+      <text x="76" y="219" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">♋️</text>
+      <text x="282" y="219" text-anchor="end" class="sans" font-size="13.5" font-weight="500" fill="#64748b">〔月〕</text>
+      <text x="54" y="256" class="phon" font-size="14" font-weight="500" fill="#64748b">5.</text>
+      <text x="76" y="256" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">越</text>
+      <text x="282" y="256" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyut6</text>
+    </g>
+    <g class="mn9">
+      <rect x="38" y="78" width="260" height="196" rx="12" fill="#ffffff" stroke="#dce6f0" stroke-width="1" filter="url(#popShadow)"/>
+      <rect x="44" y="84" width="248" height="36" rx="8" fill="#1678d3"/>
+      <text x="54" y="108" class="phon" font-size="14" font-weight="500" fill="#ffffff">1.</text>
+      <text x="76" y="108" class="sans" font-size="15.5" font-weight="600" fill="#ffffff">粵拼</text>
+      <text x="282" y="108" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#ffffff">jyut6 ping3</text>
+      <text x="54" y="145" class="phon" font-size="14" font-weight="500" fill="#64748b">2.</text>
+      <text x="76" y="145" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">月</text>
+      <text x="282" y="145" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyut6</text>
+      <text x="54" y="182" class="phon" font-size="14" font-weight="500" fill="#64748b">3.</text>
+      <text x="76" y="182" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">🈷️</text>
+      <text x="282" y="182" text-anchor="end" class="sans" font-size="13.5" font-weight="500" fill="#64748b">〔月〕</text>
+      <text x="54" y="219" class="phon" font-size="14" font-weight="500" fill="#64748b">4.</text>
+      <text x="76" y="219" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">♋️</text>
+      <text x="282" y="219" text-anchor="end" class="sans" font-size="13.5" font-weight="500" fill="#64748b">〔月〕</text>
+      <text x="54" y="256" class="phon" font-size="14" font-weight="500" fill="#64748b">5.</text>
+      <text x="76" y="256" class="sans" font-size="15.5" font-weight="500" fill="#1e293b">越</text>
+      <text x="282" y="256" text-anchor="end" class="phon" font-size="13.5" font-weight="500" fill="#64748b">jyut6</text>
+    </g>
+  </g>
+
+  <!-- Commit Key Prompt (空格 / Ctrl + Enter) -->
+  <g class="kc0">
+    <rect x="168.0" y="320" width="64" height="28" rx="7" fill="#eef5fc" stroke="#dce6f0" stroke-width="1"/>
+    <text x="200" y="338.5" text-anchor="middle" class="sans" font-size="13" font-weight="600" fill="#0b467e">空格</text>
+  </g>
+  <g class="kc1">
+    <rect x="144.0" y="320" width="112" height="28" rx="7" fill="#eef5fc" stroke="#dce6f0" stroke-width="1"/>
+    <text x="200" y="338.5" text-anchor="middle" class="mono" font-size="13" font-weight="600" fill="#0b467e">Ctrl + Enter</text>
+  </g>
+</svg>
