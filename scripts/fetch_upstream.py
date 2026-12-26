@@ -1,6 +1,11 @@
 import sys
 from datetime import datetime
-import pytz
+try:
+    from zoneinfo import ZoneInfo
+    HK_TZ = ZoneInfo('Asia/Hong_Kong')
+except ImportError:
+    import pytz
+    HK_TZ = pytz.timezone('Asia/Hong_Kong')
 from os.path import basename, isfile, join
 from glob import iglob
 from operator import itemgetter
@@ -15,7 +20,7 @@ except IndexError:
     print('Error: Please provide upstream directory as a command line argument.', file=sys.stderr)
     sys.exit(-1)
 
-current_date = (datetime.fromisoformat(sys.argv[2]).astimezone if len(sys.argv) > 2 else datetime.now)(pytz.timezone('Asia/Hong_Kong')).strftime('%Y.%m.%d')  # stick to HKT to avoid confusion
+current_date = (datetime.fromisoformat(sys.argv[2]).astimezone if len(sys.argv) > 2 else datetime.now)(HK_TZ).strftime('%Y.%m.%d')  # stick to HKT to avoid confusion
 
 def generate_header(dictionary_name):
     return f'''# Rime dictionary
@@ -61,7 +66,7 @@ with open('jyut6ping3.chars.dict.yaml', 'w', encoding='utf-8') as f:
         line = (char, jyutping, pron_rank) if pron_rank else (char, jyutping)
         print(*line, sep='\t', file=f)
 
-# word (pure-Han lexicons: word.csv, phrase.csv, proper_nouns.csv)
+# word (pure-Han lexicons: word.csv, phrase.csv, fragment.csv, proper_nouns.csv)
 
 include_cols = ['char', 'jyutping']
 words_list = []
