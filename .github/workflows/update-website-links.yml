@@ -21,8 +21,6 @@ jobs:
           for url in $(gh release view latest --repo rime/rime-cantonese --json assets --jq '.assets[].url'); do
             if [[ $url == *.exe ]]; then
               sed -i "s|^VITE_DOWNLOAD_URL_WINDOWS=.*|VITE_DOWNLOAD_URL_WINDOWS=$url|" .env
-            elif [[ $url == *.pkg ]]; then
-              sed -i "s|^VITE_DOWNLOAD_URL_MAC=.*|VITE_DOWNLOAD_URL_MAC=$url|" .env
             fi
           done
 

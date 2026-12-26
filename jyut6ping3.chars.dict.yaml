@@ -5067,13 +5067,13 @@ sort: by_weight
 鴏	dak6
 𣏾	dak6
 䏙	dam1
-揼	dam1
+揼	dam1	12%
 㕪	dam2
 㱽	dam2
 䉞	dam2
 丼	dam2
 抌	dam2
-揼	dam2	12%
+揼	dam2	3%
 沊	dam2
 澸	dam2
 瓭	dam2
@@ -5152,7 +5152,7 @@ sort: by_weight
 耷	dap1	3%
 𦖿	dap1
 㧺	dap6
-揼	dap6	12%
+揼	dap6
 撘	dap6	12%
 𠳖	dap6
 𢱕	dap6
@@ -33485,7 +33485,7 @@ sort: by_weight
 籱	zoek3
 繳	zoek3	3%
 芍	zoek3	3%
-著	zoek3	12%
+著	zoek3	3%
 謶	zoek3	12%
 酌	zoek3
 鐯	zoek3
@@ -33500,7 +33500,7 @@ sort: by_weight
 爝	zoek6	12%
 皭	zoek6	12%
 着	zoek6
-著	zoek6
+著	zoek6	3%
 鐯	zoek6	12%
 𤏲	zoek6
 㯑	zoeng1
@@ -34194,7 +34194,7 @@ sort: by_weight
 紸	zyu3
 罜	zyu3
 翥	zyu3	12%
-著	zyu3	12%
+著	zyu3
 蛀	zyu3
 註	zyu3
 足	zyu3	0%

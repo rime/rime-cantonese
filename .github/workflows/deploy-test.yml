@@ -8,6 +8,7 @@ on:
       - '*.yaml'  # root directory only
       - '*.txt'
       - '*.db'
+      - '*.gram'
       - 'recipe.toml'
       - 'opencc/**'
       - '.ci/**'
@@ -18,6 +19,7 @@ on:
       - '*.yaml'
       - '*.txt'
       - '*.db'
+      - '*.gram'
       - 'recipe.toml'
       - 'opencc/**'
       - '.ci/**'
@@ -31,7 +33,8 @@ jobs:
         uses: actions/checkout@v5
       - name: Install rime engine
         run: |
-          sudo apt-get install ibus-rime -y
+          sudo apt-get update
+          sudo apt-get install -y ibus-rime librime-plugin-octagram || sudo apt-get install -y ibus-rime
       - name: Install rime-cantonese files from checked out branch
         run: |
           chmod u+x ./.ci/*
@@ -39,7 +42,7 @@ jobs:
           curl -fsSL https://git.io/rime-install | bash -s -- rime/rime-cantonese@install/clean-install-packages.conf
           rm clean-install-packages.conf
           # Overlay checked out branch files (e.g. PR refs) so CI tests the PR itself instead of origin/main
-          cp -f ./jyut6ping3*.yaml ./symbols_cantonese.yaml ./essay-cantonese.txt ./predict-cantonese.db "$rime_dir/"
+          cp -f ./jyut6ping3*.yaml ./symbols_cantonese.yaml ./essay-cantonese.txt ./octagram-cantonese.gram ./predict-cantonese.db "$rime_dir/"
           mkdir -p "$rime_dir/opencc"
           cp -f ./opencc/* "$rime_dir/opencc/"
 

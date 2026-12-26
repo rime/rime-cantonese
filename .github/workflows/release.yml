@@ -8,6 +8,7 @@ on:
       - '*.yaml'  # root directory only
       - '*.txt'
       - '*.db'
+      - '*.gram'
       - 'recipe.toml'
       - 'opencc/**'
   schedule:

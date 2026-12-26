@@ -1,7 +1,7 @@
 [recipe]
 id = "cantonese"
 name = "粵語拼音"
-description = "Rime 粵語拼音輸入方案（含粵語詞頻表與聯想詞庫）"
+description = "Rime 粵語拼音輸入方案（含粵語詞頻表、八股文語言模型與聯想詞庫）"
 dependencies = ["prelude"]
 
 [install]
@@ -12,5 +12,6 @@ source = [
 ]
 assets = [
   "opencc/*",
+  "octagram-cantonese.gram",
   "predict-cantonese.db",
 ]

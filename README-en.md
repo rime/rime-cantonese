@@ -30,9 +30,6 @@
   <a href="https://jyutping.net"><img src="https://github.com/user-attachments/assets/f1e5b71f-f60e-4c35-8744-2513ce9e643b" alt="Download Rime Cantonese at jyutping.net"/></a>
 </p>
 
-> [!WARNING]
-> **Note for macOS Squirrel Users**: Updating via Squirrel's built-in updater replaces the bundled Cantonese schemas with stock Mandarin defaults. Please download the pre-packaged `.pkg` installer from [Releases](https://github.com/rime/rime-cantonese/releases) or [jyutping.net](https://jyutping.net) and reinstall (no need to uninstall first; log out and log back in after installation).
-
 ---
 
 ## Typing Demo
@@ -47,8 +44,8 @@ This recipe ships two schemas: **`jyut6ping3`** (numbered-tone Jyutping display)
 
 | Platform / Method | Installation |
 | :--- | :--- |
-| **Windows / macOS Bundled Installers** | Download one-click Weasel (`.exe`) or Squirrel (`.pkg`) installers from [**jyutping.net**](https://jyutping.net) or [**GitHub Releases**](https://github.com/rime/rime-cantonese/releases) |
-| **Plum (`rime-install`) Recipe** | Recipe: ℞ **`cantonese`** (`bash rime-install cantonese`) |
+| **Windows Bundled Installer** | Download the one-click Weasel (`.exe`) installer from [**jyutping.net**](https://jyutping.net) or [**GitHub Releases**](https://github.com/rime/rime-cantonese/releases) |
+| **Plum (`rime-install`) / macOS Squirrel** | Install official [Squirrel](https://rime.im/) (or any Rime frontend) and install recipe ℞ **`cantonese`** (`bash rime-install cantonese`) |
 | **Debian / Ubuntu** | `sudo apt install ibus-rime rime-data-jyut6ping3` (or with `fcitx5-rime`) |
 | **Arch Linux** | `sudo pacman -S rime-cantonese` |
 
@@ -119,9 +116,11 @@ Press <kbd>Ctrl</kbd> + <kbd>`</kbd> and choose 「有 Emoji」 to enable Canton
   states: [ 冇 Emoji, 有 Emoji ]
 ```
 
-### 6. Next-Word Prediction
+### 6. Cantonese Language Model & Next-Word Prediction
 
-This schema includes a Cantonese next-word prediction database (`predict-cantonese.db`), which is **disabled by default** so the candidate menu does not pop up automatically after committing a word. Toggle it anytime via <kbd>Ctrl</kbd> + <kbd>`</kbd> → 「開啓聯想詞」, or enable it by default in `jyut6ping3.schema.yaml`:
+This schema ships with a compact native Cantonese Octagram language model (`octagram-cantonese.gram`) enabled by default to improve full-sentence typing and contextual disambiguation (gracefully falling back to `essay-cantonese.txt` on frontends without `librime-octagram`).
+
+It also includes a Cantonese next-word prediction database (`predict-cantonese.db`), which is **disabled by default** so the candidate menu does not pop up automatically after committing a word. Toggle it anytime via <kbd>Ctrl</kbd> + <kbd>`</kbd> → 「開啓聯想詞」, or enable it by default in `jyut6ping3.schema.yaml`:
 
 ```yaml
 - name: prediction

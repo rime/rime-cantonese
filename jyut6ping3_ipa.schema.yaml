@@ -27,6 +27,9 @@ translator:
   dictionary: jyut6ping3
   prism: jyut6ping3_ipa
   spelling_hints: 8
+  contextual_suggestions: true
+  max_homophones: 7
+  max_homographs: 7
   preedit_format:
     - xform/ng/ŋ/                                     # 事前將 ng 改做 ŋ
     - xform/^| |'/,/                                  # 用 , 代表音節開頭

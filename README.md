@@ -29,9 +29,6 @@
   <a href="https://jyutping.net"><img src="https://github.com/user-attachments/assets/aa3833a0-f520-46dd-823f-d0e4300f76a6" alt="jyutping.net 一鍵下載粵拼輸入法"/></a>
 </p>
 
-> [!WARNING]
-> **macOS 用户請注意**：如果你透過鼠鬚管（Squirrel）內置更新功能升級，更新後可能會變返普通話輸入而唔見晒粵語方案。請直接到 [Releases 發佈頁](https://github.com/rime/rime-cantonese/releases) 或 [jyutping.net](https://jyutping.net) 下載返粵拼安裝包重新安裝一次；重新安裝前**唔需要**移除舊版本，安裝後**登出再登入**即可正常使用。
-
 ---
 
 ## 打字演示
@@ -46,8 +43,8 @@
 
 | 平台／方式 | 安裝方法 |
 | :--- | :--- |
-| **Windows / macOS 一鍵安裝包** | 前往 [**jyutping.net**](https://jyutping.net) 或 [**GitHub Releases**](https://github.com/rime/rime-cantonese/releases) 下載預置粵拼嘅小狼毫（Weasel `.exe`）或鼠鬚管（Squirrel `.pkg`）安裝包 |
-| **東風破（`plum`）配方** | 配方名稱：℞ **`cantonese`**（執行 `bash rime-install cantonese`） |
+| **Windows 一鍵安裝包** | 前往 [**jyutping.net**](https://jyutping.net) 或 [**GitHub Releases**](https://github.com/rime/rime-cantonese/releases) 下載預置粵拼嘅小狼毫（Weasel `.exe`）安裝包 |
+| **東風破（`plum`）／macOS（鼠鬚管）** | 先安裝官方 [Squirrel（鼠鬚管）](https://rime.im/) 或其他 Rime 前端，再以配方 ℞ **`cantonese`** 安裝（`bash rime-install cantonese`） |
 | **Debian / Ubuntu** | `sudo apt install ibus-rime rime-data-jyut6ping3`（或配搭 `fcitx5-rime`） |
 | **Arch Linux** | `sudo pacman -S rime-cantonese` |
 
@@ -120,9 +117,11 @@
   states: [ 冇 Emoji, 有 Emoji ]
 ```
 
-### 6. 聯想詞輸入
+### 6. 粵語語言模型與聯想詞輸入
 
-本方案內置基於粵語口語語料訓練嘅聯想詞庫（`predict-cantonese.db`），預設為**關閉**狀態（避免打完字後自動彈出候選面板）。可隨時撳 <kbd>Ctrl</kbd> + <kbd>`</kbd> 打開選單揀「開啓聯想詞」，或喺 `jyut6ping3.schema.yaml` 將 `prediction` 設為 `reset: 1` 永久預設開啓：
+本方案預設內置基於多領域粵語語料訓練嘅輕量八股文語言模型（`octagram-cantonese.gram`），自動提升長句連打與上下文同音消歧準確度（如所用前端未載入 `librime-octagram` 插件則自動回退至詞頻表）。
+
+同時內置粵語聯想詞庫（`predict-cantonese.db`），預設為**關閉**狀態（避免打完字後自動彈出候選面板）。可隨時撳 <kbd>Ctrl</kbd> + <kbd>`</kbd> 打開選單揀「開啓聯想詞」，或喺 `jyut6ping3.schema.yaml` 將 `prediction` 設為 `reset: 1` 永久預設開啓：
 
 ```yaml
 - name: prediction

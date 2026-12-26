@@ -150,6 +150,9 @@ speller:
 translator:
   dictionary: jyut6ping3
   spelling_hints: 8  # 將呢度改作 0，可以去除候選字後邊嘅粵拼提示
+  contextual_suggestions: true
+  max_homophones: 7
+  max_homographs: 7
   preedit_format:
     - xform/([aeiouymngptk])vv/${1}4/
     - xform/([aeiouymngptk])xx/${1}5/
@@ -255,8 +258,15 @@ recognizer:
 predictor:
   db: predict-cantonese.db
 
+grammar:
+  language: octagram-cantonese
+  collocation_max_length: 5
+  collocation_min_length: 2
+  collocation_penalty: -12
+  non_collocation_penalty: -12
+  weak_collocation_penalty: -24
+  rear_penalty: -18
+
 __patch:
-  # 八股文語言模型（zh-hant-t-essay-bgw.gram）以書面語／普通話語料訓練，會干擾粵語詞頻排序，故預設停用
-  #- grammar:/hant?
   # 用户自訂設定
   - jyut6ping3.custom:/patch?
