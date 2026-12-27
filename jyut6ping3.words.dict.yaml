@@ -7,7 +7,7 @@
 
 ---
 name: jyut6ping3.words
-version: "2026.12.27"
+version: "2026.12.28"
 sort: by_weight
 ...
 
@@ -15406,7 +15406,6 @@ sort: by_weight
 得㗎	dak1 gaa3
 德格	dak1 gaak3
 德甲	dak1 gaap3
-得咁	dak1 gam3
 得救	dak1 gau3
 得幾	dak1 gei2
 得記	dak1 gei3
@@ -26425,6 +26424,8 @@ sort: by_weight
 噉吖	gam2 aa1
 噉啊	gam2 aa3
 噉呀	gam2 aa4
+噉擺	gam2 baai2
+噉畀	gam2 bei2
 錦標	gam2 biu1
 感嚫	gam2 can1
 感親	gam2 can1
@@ -26433,9 +26434,9 @@ sort: by_weight
 錦菜	gam2 coi3
 感戴	gam2 daai3
 噉點	gam2 dim2
-咁屌	gam2 diu2
 噉屌	gam2 diu2
 敢當	gam2 dong1
+噉都	gam2 dou1
 感到	gam2 dou3
 噉讀	gam2 duk6
 感動	gam2 dung6
@@ -26463,7 +26464,6 @@ sort: by_weight
 噉係	gam2 hai6
 感興	gam2 hing3
 感荷	gam2 ho6
-噉好	gam2 hou2
 感恩	gam2 jan1
 感人	gam2 jan4
 噉又	gam2 jau6
@@ -26495,7 +26495,6 @@ sort: by_weight
 噉呢	gam2 ne1
 噉你	gam2 nei5
 感悟	gam2 ng6
-噉啱	gam2 ngaam1
 噉我	gam2 ngo5
 感念	gam2 nim6
 錦囊	gam2 nong4
@@ -26530,6 +26529,7 @@ sort: by_weight
 感懷	gam2 waai4
 感喟	gam2 wai2
 敢爲	gam2 wai4
+噉搵	gam2 wan2
 噉喎	gam2 wo3
 錦和	gam2 wo4
 澉䭕	gam2 zaam2
@@ -26546,11 +26546,9 @@ sort: by_weight
 感召	gam2 ziu6
 噉做	gam2 zou6
 感觸	gam2 zuk1
-咁擺	gam3 baai2
 咁爆	gam3 baau3
 禁閉	gam3 bai3
 禁品	gam3 ban2
-咁畀	gam3 bei2
 禁播	gam3 bo3
 咁薄	gam3 bok6
 咁背	gam3 bui3
@@ -26566,7 +26564,6 @@ sort: by_weight
 禁地	gam3 dei6
 紺殿	gam3 din6
 咁多	gam3 do1
-咁都	gam3 dou1
 禁賭	gam3 dou2
 禁毒	gam3 duk6
 咁凍	gam3 dung3
@@ -26577,11 +26574,8 @@ sort: by_weight
 咁肥	gam3 fei4
 禁火	gam3 fo2
 咁歡	gam3 fun1
-咁款	gam3 fun2
 禁戒	gam3 gaai3
-咁咁	gam3 gam3
 禁鐖	gam3 gei1
-咁幾	gam3 gei2
 禁忌	gam3 gei6
 禁見	gam3 gin3
 咁驚	gam3 ging1
@@ -26601,9 +26595,8 @@ sort: by_weight
 禁口	gam3 hau2
 咁謙	gam3 him1
 咁興	gam3 hing1
+咁好	gam3 hou2
 咁淫	gam3 jam4
-咁有	gam3 jau5
-咁又	gam3 jau6
 禁夜	gam3 je6
 咁易	gam3 ji6
 咁嚴	gam3 jim4
@@ -26613,7 +26606,6 @@ sort: by_weight
 紺燕	gam3 jin3
 咁熱	gam3 jit6
 禁藥	gam3 joek6
-咁樣	gam3 joeng6
 禁慾	gam3 juk6
 禁用	gam3 jung6
 禁漁	gam3 jyu4
@@ -26632,20 +26624,16 @@ sort: by_weight
 咁喬	gam3 kiu4
 咁撈	gam3 laau1
 禁例	gam3 lai6
-咁呢	gam3 le1
 咁叻	gam3 lek1
 咁靚	gam3 leng3
 咁靈	gam3 ling4
 禁令	gam3 ling6
-咁落	gam3 lok6
 禁老	gam3 lou5
 禁臠	gam3 lyun5
-咁問	gam3 man6
 咁嚤	gam3 mo1
 贛南	gam3 naam4
 咁難	gam3 naan4
 咁啱	gam3 ngaam1
-咁內	gam3 noi6
 咁耐	gam3 noi6
 咁惡	gam3 ok3
 咁孱	gam3 saan4
@@ -26666,7 +26654,6 @@ sort: by_weight
 禁條	gam3 tiu4
 紺瞳	gam3 tung4
 禁衛	gam3 wai6
-咁搵	gam3 wan2
 禁運	gam3 wan6
 咁盞	gam3 zaan2
 禁制	gam3 zai3
@@ -26675,7 +26662,6 @@ sort: by_weight
 咁憎	gam3 zang1
 贛州	gam3 zau1
 禁酒	gam3 zau2
-咁就	gam3 zau6
 禁卒	gam3 zeot1
 禁指	gam3 zi2
 禁止	gam3 zi2
@@ -34937,7 +34923,6 @@ sort: by_weight
 行到	haang4 dou3
 桁架	haang4 gaa3
 行街	haang4 gaai1
-行咁	haang4 gam3
 行經	haang4 ging1
 桁桷	haang4 gok3
 桁角	haang4 gok3
@@ -41784,7 +41769,6 @@ sort: by_weight
 一家	jat1 gaa1
 一介	jat1 gaai3
 一間	jat1 gaan1
-一咁	jat1 gam3
 一己	jat1 gei2
 一舉	jat1 geoi2
 一句	jat1 geoi3
@@ -42640,7 +42624,6 @@ sort: by_weight
 有加	jau5 gaa1
 有㗎	jau5 gaa3
 誘姦	jau5 gaan1
-有咁	jau5 gam3
 有夠	jau5 gau3
 有救	jau5 gau3
 有奇	jau5 gei1
@@ -42807,7 +42790,6 @@ sort: by_weight
 右方	jau6 fong1
 鼬獾	jau6 fun1
 又噉	jau6 gam2
-又咁	jau6 gam3
 又夠	jau6 gau3
 右鍵	jau6 gin6
 右江	jau6 gong1
@@ -45476,7 +45458,6 @@ sort: by_weight
 要加	jiu3 gaa1
 要㗎	jiu3 gaa3
 要價	jiu3 gaa3
-要咁	jiu3 gam3
 要跟	jiu3 gan1
 要緊	jiu3 gan2
 要嘅	jiu3 ge3
@@ -49424,7 +49405,6 @@ sort: by_weight
 佢啲	keoi5 di1
 佢都	keoi5 dou1
 佢㗎	keoi5 gaa3
-佢咁	keoi5 gam3
 佢嘅	keoi5 ge3
 距骨	keoi5 gwat1
 佢好	keoi5 hou2
@@ -57609,7 +57589,6 @@ sort: by_weight
 米格	mai5 gaak3
 咪搞	mai5 gaau2
 米搞	mai5 gaau2
-咪咁	mai5 gam3
 米羹	mai5 gang1
 米機	mai5 gei1
 咪個	mai5 go3
@@ -58233,7 +58212,6 @@ sort: by_weight
 乜都	mat1 dou1
 乜款	mat1 fun2
 乜噉	mat1 gam2
-乜咁	mat1 gam3
 乜鳩	mat1 gau1
 乜記	mat1 gei3
 乜歌	mat1 go1
@@ -61214,7 +61192,6 @@ sort: by_weight
 末端	mut6 dyun1
 末段	mut6 dyun6
 沒法	mut6 faat3
-沒咁	mut6 gam3
 沒勁	mut6 ging3
 末哥	mut6 go1
 末後	mut6 hau6
@@ -74045,7 +74022,6 @@ sort: by_weight
 仙家	sin1 gaa1
 先㗎	sin1 gaa3
 仙界	sin1 gaai3
-先咁	sin1 gam3
 先機	sin1 gei1
 仙居	sin1 geoi1
 先見	sin1 gin3
@@ -78848,7 +78824,6 @@ sort: by_weight
 睇更	tai2 gaang1
 睇偈	tai2 gai2
 體感	tai2 gam2
-睇咁	tai2 gam3
 睇緊	tai2 gan2
 睇梗	tai2 gang2
 睇夠	tai2 gau3
@@ -85807,7 +85782,6 @@ sort: by_weight
 會㗎	wui5 gaa3
 會揀	wui5 gaan2
 會教	wui5 gaau3
-會咁	wui5 gam3
 會嘅	wui5 ge3
 會改	wui5 goi2
 會講	wui5 gong2
@@ -88418,7 +88392,7 @@ sort: by_weight
 冑甲	zau6 gaap3
 就搞	zau6 gaau2
 酎金	zau6 gam1
-就咁	zau6 gam3
+就噉	zau6 gam2
 就跟	zau6 gan1
 就近	zau6 gan6
 就夠	zau6 gau3
@@ -89577,7 +89551,6 @@ sort: by_weight
 秪今	zi1 gam1
 資金	zi1 gam1
 之噉	zi1 gam2
-之咁	zi1 gam3
 支根	zi1 gan1
 知機	zi1 gei1
 鎡基	zi1 gei1
@@ -98135,7 +98108,6 @@ sort: by_weight
 不歸路	bat1 gwai1 lou6
 不龜手	bat1 gwai1 sau2
 不過噉	bat1 gwo3 gam2
-不過咁	bat1 gwo3 gam3
 不過係	bat1 gwo3 hai6
 不過意	bat1 gwo3 ji3
 不過我	bat1 gwo3 ngo5
@@ -108311,7 +108283,6 @@ sort: by_weight
 都唔睬	dou1 m4 coi2
 都唔定	dou1 m4 ding6
 都唔敢	dou1 m4 gam2
-都唔咁	dou1 m4 gam3
 都唔夠	dou1 m4 gau3
 都唔係	dou1 m4 hai6
 都唔好	dou1 m4 hou2
@@ -112876,9 +112847,7 @@ sort: by_weight
 雞芙翅	gai1 fu4 ci3
 鷄扶翅	gai1 fu4 ci3
 雞魁石	gai1 fui1 sek6
-雞咁腳	gai1 gam2 goek3
 雞噉腳	gai1 gam2 goek3
-鷄噉腳	gai1 gam2 goek3
 雞噉眼	gai1 gam2 ngaan5
 雞腳黃	gai1 goek3 wong4
 雞穀袋	gai1 guk1 doi6
@@ -113540,19 +113509,16 @@ sort: by_weight
 金鑽璽	gam1 zyun3 saai2
 錦標賽	gam2 biu1 coi3
 錦壆路	gam2 bok3 lou6
-噉衰㗎	gam2 ceoi1 gaa3
 噉隨便	gam2 ceoi4 bin2
 感情線	gam2 cing4 sin3
 噉速度	gam2 cuk1 dou6
 噉重得	gam2 cung4 dak1
 噉大家	gam2 daai6 gaa1
 噉但係	gam2 daan6 hai6
-噉得閒	gam2 dak1 haan4
 噉得啦	gam2 dak1 laa1
 噉的確	gam2 dik1 kok3
 噉點呢	gam2 dim2 le1
 噉點算	gam2 dim2 syun3
-咁都得	gam2 dou1 dak1
 噉都得	gam2 dou1 dak1
 噉都好	gam2 dou1 hou2
 噉都有	gam2 dou1 jau5
@@ -113560,6 +113526,7 @@ sort: by_weight
 噉都話	gam2 dou1 waa6
 噉都會	gam2 dou1 wui5
 感化院	gam2 faa3 jyun2
+噉瞓啦	gam2 fan3 laa1
 錦豐苑	gam2 fung1 jyun2
 噉㗎啦	gam2 ga3 laa1
 噉㗎你	gam2 gaa3 nei5
@@ -113614,7 +113581,6 @@ sort: by_weight
 噉樣衰	gam2 joeng2 ceoi1
 噉樣㗎	gam2 joeng2 gaa3
 噉樣嘅	gam2 joeng2 ge3
-咁樣樣	gam2 joeng2 joeng2
 噉樣樣	gam2 joeng2 joeng2
 噉樣啦	gam2 joeng2 la1
 噉樣呢	gam2 joeng2 le1
@@ -113717,6 +113683,7 @@ sort: by_weight
 咁大禍	gam3 daai6 wo6
 咁單純	gam3 daan1 seon4
 咁低能	gam3 dai1 nang4
+咁得閒	gam3 dak1 haan4
 咁得意	gam3 dak1 ji3
 咁多啊	gam3 do1 aa3
 咁多呀	gam3 do1 aa4
@@ -113735,14 +113702,12 @@ sort: by_weight
 咁多手	gam3 do1 sau2
 咁多圖	gam3 do1 tou4
 咁多位	gam3 do1 wai2
-咁都話	gam3 dou1 waa6
 禁毒處	gam3 duk6 cyu3
 咁快脆	gam3 faai3 ceoi3
 咁快速	gam3 faai3 cuk1
 咁快就	gam3 faai3 zau6
-咁瞓啦	gam3 fan3 laa1
 禁飛區	gam3 fei1 keoi1
-咁複習	gam3 fuk1 zaap6
+咁複雜	gam3 fuk1 zaap6
 咁簡單	gam3 gaan2 daan1
 咁感性	gam3 gam2 sing3
 禁忌語	gam3 gei6 jyu5
@@ -113787,7 +113752,6 @@ sort: by_weight
 咁論盡	gam3 leon6 zeon6
 咁零丁	gam3 ling4 ding1
 咁瞭解	gam3 liu5 gaai2
-咁咯喔	gam3 lok3 ak1
 咁狼胎	gam3 long4 toi1
 咁老友	gam3 lou5 jau5
 咁慢嘅	gam3 maan6 ge3
@@ -113809,6 +113773,7 @@ sort: by_weight
 咁辛苦	gam3 san1 fu2
 咁神速	gam3 san4 cuk1
 咁神心	gam3 san4 sam1
+咁衰㗎	gam3 seoi1 gaa3
 噤聲令	gam3 sing1 ling6
 咁小事	gam3 siu2 si6
 咁上緊	gam3 soeng6 gan2
@@ -113829,7 +113794,6 @@ sort: by_weight
 咁直接	gam3 zik6 zip3
 咁正嘅	gam3 zing3 ge3
 咁正經	gam3 zing3 ging1
-咁證明	gam3 zing3 ming4
 咁正常	gam3 zing3 soeng4
 咁早返	gam3 zou2 faan1
 撳錯掣	gam6 co3 zai3
@@ -118409,9 +118373,7 @@ sort: by_weight
 客蚤屬	haak3 zou2 suk6
 闞家偉	haam2 gaa1 wai5
 喊出嚟	haam3 ceot1 lai4
-喊噉口	haam3 daam6 hau2
 喊噉口	haam3 gam2 hau2
-喊咁口	haam3 gam3 hau2
 喊喊口	haam3 haam3 hau2
 喊口婆	haam3 hau2 po2
 喊撚咗	haam3 lan2 zo2
@@ -118684,8 +118646,6 @@ sort: by_weight
 係邊條	hai6 bin1 tiu4
 係對面	hai6 deoi3 min6
 係都要	hai6 dou1 jiu3
-係噉大	hai6 gam2 daai6
-係噉多	hai6 gam2 do1
 係噉㗎	hai6 gam2 gaa3
 係噉嘅	hai6 gam2 ge2
 係噉意	hai6 gam2 ji2
@@ -121253,7 +121213,6 @@ sort: by_weight
 學唔到	hok6 m4 dou3
 學務處	hok6 mou6 cyu3
 學我噉	hok6 ngo5 gam2
-學我咁	hok6 ngo5 gam3
 鶴山區	hok6 saan1 keoi1
 鶴山西	hok6 saan1 sai1
 鶴山市	hok6 saan1 si5
@@ -134691,6 +134650,7 @@ sort: by_weight
 唔係咓	m4 hai6 aa5
 唔係處	m4 hai6 cyu3
 唔係㗎	m4 hai6 gaa3
+唔係噉	m4 hai6 gam2
 唔係嘅	m4 hai6 ge3
 唔係幾	m4 hai6 gei2
 唔係啩	m4 hai6 gwaa3
@@ -134734,6 +134694,7 @@ sort: by_weight
 唔好畀	m4 hou2 bei2
 唔好彩	m4 hou2 coi2
 唔好處	m4 hou2 cyu3
+唔好噉	m4 hou2 gam2
 唔好過	m4 hou2 gwo3
 唔好喺	m4 hou2 hai2
 唔好口	m4 hou2 hau2
@@ -134947,6 +134908,7 @@ sort: by_weight
 唔爲意	m4 wai4 ji3
 唔會凍	m4 wui5 dung3
 唔會返	m4 wui5 faan1
+唔會噉	m4 wui5 gam2
 唔會係	m4 wui5 hai6
 唔會去	m4 wui5 heoi3
 唔會啦	m4 wui5 laa1
@@ -140827,7 +140789,6 @@ sort: by_weight
 牛痘病	ngau4 dau6 beng6
 牛犢子	ngau4 duk6 zi2
 牛歡喜	ngau4 fun1 hei2
-牛咁眼	ngau4 gam2 ngaan5
 牛噉眼	ngau4 gam2 ngaan5
 牛筋草	ngau4 gan1 cou2
 牛筋琴	ngau4 gan1 kam4
@@ -141122,7 +141083,6 @@ sort: by_weight
 我一直	ngo5 jat1 zik6
 我日日	ngo5 jat6 jat6
 我有啲	ngo5 jau5 dit1
-我有咁	ngo5 jau5 gam3
 我有咩	ngo5 jau5 me1
 我有冇	ngo5 jau5 mou5
 我有我	ngo5 jau5 ngo5
@@ -161180,7 +161140,6 @@ sort: by_weight
 造物主	zou6 mat6 zyu2
 做咩啊	zou6 me1 aa3
 做咩返	zou6 me1 faan1
-做咩咁	zou6 me1 gam3
 做咩也	zou6 me1 jaa5
 做咩事	zou6 me1 si6
 做磨心	zou6 mo4 sam1
@@ -165292,7 +165251,7 @@ sort: by_weight
 布隆方丹	bou3 lung4 fong1 daan1
 報案中心	bou3 on3 zung1 sam1
 布西亞灣	bou3 sai1 aa3 waan1
-報仇咁報	bou3 sau4 gam3 bou3
+報仇噉報	bou3 sau4 gam2 bou3
 報仇雪恥	bou3 sau4 syut3 ci2
 報仇雪恨	bou3 sau4 syut3 han6
 布提亞人	bou3 tai4 aa3 jan4
@@ -168218,7 +168177,6 @@ sort: by_weight
 打爛齋鉢	daa2 laan6 zaai1 but3
 打爛齋鉢	daa2 laan6 zaai1 but6
 打鑼噉聲	daa2 lo2 gam2 seng1
-打鑼咁搵	daa2 lo2 gam2 wan2
 打鑼噉搵	daa2 lo2 gam2 wan2
 打落水狗	daa2 lok6 seoi2 gau2
 打馬虎眼	daa2 maa5 fu2 ngaan5
@@ -169785,7 +169743,6 @@ sort: by_weight
 點解要同	dim2 gaai2 jiu3 tung4
 點解佢講	dim2 gaai2 keoi5 gong2
 點解佢會	dim2 gaai2 keoi5 wui5
-點解你咁	dim2 gaai2 nei5 gam3
 點解你又	dim2 gaai2 nei5 jau6
 點解你唔	dim2 gaai2 nei5 m4
 點解會噉	dim2 gaai2 wui3 gam2
@@ -169812,10 +169769,10 @@ sort: by_weight
 點頭之交	dim2 tau4 zi1 gaau1
 點頭招呼	dim2 tau4 ziu1 fu1
 點話點好	dim2 waa6 dim2 hou2
-點會噉蠢	dim2 wui5 gam2 ceon2
 點會噉㗎	dim2 wui5 gam2 gaa3
 點會噉諗	dim2 wui5 gam2 nam2
 點會噉做	dim2 wui5 gam2 zou6
+點會咁蠢	dim2 wui5 gam3 ceon2
 點會唔會	dim2 wui5 m4 wui5
 點陣字體	dim2 zan6 zi6 tai2
 點知畀人	dim2 zi1 bei2 jan4
@@ -173655,7 +173612,6 @@ sort: by_weight
 教會學校	gaau3 wui6 hok6 haau6
 教職員工	gaau3 zik1 jyun4 gung1
 教宗座駕	gaau3 zung1 zo6 gaa3
-雞噉腳噉	gai1 daam6 goek3 gam2
 雞蛋炒飯	gai1 daan2 caau2 faan6
 雞蛋麪餅	gai1 daan2 min6 beng2
 雞蛋糖水	gai1 daan2 tong4 seoi2
@@ -173665,6 +173621,7 @@ sort: by_weight
 雞飛蛋打	gai1 fei1 daan2 daa2
 雞飛狗跳	gai1 fei1 gau2 tiu3
 雞飛狗走	gai1 fei1 gau2 zau2
+雞噉腳噉	gai1 gam2 goek3 gam2
 雞谷山路	gai1 guk1 saan1 lou6
 雞骨支牀	gai1 gwat1 zi1 cong4
 雞犬不寧	gai1 hyun2 bat1 ning4
@@ -173967,7 +173924,7 @@ sort: by_weight
 感激流涕	gam2 gik1 lau4 tai3
 感激涕零	gam2 gik1 tai3 ling4
 感覺器官	gam2 gok3 hei3 gun1
-噉高噉大	gam2 gou1 gam2 daai6
+噉講說話	gam2 gong2 syut3 waa6
 噉行落車	gam2 hang4 lok6 ce1
 噉可以點	gam2 ho2 ji5 dim2
 噉好唔好	gam2 hou2 m4 hou2
@@ -174066,7 +174023,6 @@ sort: by_weight
 咁快就溝	gam3 faai3 zau6 kau1
 禁飛名單	gam3 fei1 ming4 daan1
 咁假嘅人	gam3 gaa3 ge3 jan4
-咁講說話	gam3 gong2 syut3 waa6
 咁高咁大	gam3 gou1 gam3 daai2
 咁鬼多人	gam3 gwai2 do1 jan4
 咁貴都買	gam3 gwai3 dou1 maai5
@@ -175549,7 +175505,7 @@ sort: by_weight
 港九小輪	gong2 gau2 siu2 leon4
 講句駁句	gong2 geoi3 bok3 geoi3
 講極唔明	gong2 gik6 m4 ming4
-講古咁講	gong2 gu2 gam3 gong2
+講古噉講	gong2 gu2 gam2 gong2
 講過算數	gong2 gwo3 syun3 sou3
 講下講下	gong2 haa5 gong2 haa5
 講下笑啫	gong2 haa5 siu3 ze1
@@ -175589,7 +175545,7 @@ sort: by_weight
 港城街道	gong2 sing4 gaai1 dou6
 講少句吖	gong2 siu2 geoi3 a1
 講笑㗎嘛	gong2 siu3 ga3 maa3
-講笑咁講	gong2 siu3 gam2 gong2
+講笑噉講	gong2 siu3 gam2 gong2
 港鐵巴士	gong2 tit3 baa1 si2
 港鐵公司	gong2 tit3 gung1 si1
 港台電視	gong2 toi4 din6 si6
@@ -177553,6 +177509,7 @@ sort: by_weight
 係咯係咯	hai6 lo3 hai6 lo3
 係唔係啊	hai6 m4 hai6 aa3
 係唔係㗎	hai6 m4 hai6 gaa2
+係唔係噉	hai6 m4 hai6 gam2
 係唔係呢	hai6 m4 hai6 le1
 係唔係我	hai6 m4 hai6 ngo5
 係唔係先	hai6 m4 hai6 sin1
@@ -181362,7 +181319,6 @@ sort: by_weight
 一字褒貶	jat1 zi6 bou1 bin2
 一字千金	jat1 zi6 cin1 gam1
 一字咁淺	jat1 zi6 gam3 cin2
-一字咁錢	jat1 zi6 gam3 cin2
 一字該淺	jat1 zi6 goi1 cin2
 一字一板	jat1 zi6 jat1 baan2
 一字一句	jat1 zi6 jat1 geoi3
@@ -182459,7 +182415,6 @@ sort: by_weight
 怡和大廈	ji4 wo4 daai6 haa6
 移樽就教	ji4 zeon1 zau6 gaau3
 頤指氣使	ji4 zi2 hei3 sai2
-而字咁手	ji4 zi6 gam2 sau2
 而字噉手	ji4 zi6 gam2 sau2
 耳鬢廝磨	ji5 ban3 si1 mo4
 以備不測	ji5 bei6 bat1 caak1
@@ -184926,7 +184881,7 @@ sort: by_weight
 佢仲未到	keoi5 zung6 mei6 dou3
 佢仲在生	keoi5 zung6 zoi6 saang1
 拒絕毒品	keoi5 zyut6 duk6 ban2
-畸卡咁笑	ki1 kaa1 gam3 siu3
+畸卡噉笑	ki1 kaa1 gam2 siu3
 畸畸卡卡	ki1 ki1 kaa1 kaa1
 虢礫緙嘞	kik1 lik1 kaak1 laak1
 闃礫緙嘞	kik1 lik1 kaak1 laak1
@@ -187762,7 +187717,6 @@ sort: by_weight
 唔使擔心	m4 sai2 daam1 sam1
 唔使多謝	m4 sai2 do1 ze6
 唔使噉嘅	m4 sai2 gam2 ge3
-唔使咁嘅	m4 sai2 gam3 ge3
 唔使急嘅	m4 sai2 gap1 ge3
 唔使幾耐	m4 sai2 gei2 noi6
 唔使驚㗎	m4 sai2 geng1 gaa3
@@ -188271,7 +188225,7 @@ sort: by_weight
 盲目攀比	maang4 muk6 paan1 bei2
 盲頭烏蠅	maang4 tau4 wu1 jing1
 猛火煎堆	maang5 fo2 zin1 deoi1
-猛噉嗍氣	maang5 gam2 sok3 hei3
+猛咁嗍氣	maang5 gam3 sok3 hei3
 猛擊一掌	maang5 gik1 jat1 zoeng2
 猛龍特囧	maang5 lung4 dak6 gwing2
 猛龍活虎	maang5 lung4 wut6 fu2
@@ -189555,7 +189509,7 @@ sort: by_weight
 望風而逃	mong6 fung1 ji4 tou4
 望加錫人	mong6 gaa1 sek3 jan4
 望君嘗糞	mong6 gwan1 soeng4 fan3
-望光咁早	mong6 gwong1 gam2 zou2
+望光咁早	mong6 gwong1 gam3 zou2
 望廈炮台	mong6 haa6 paau3 toi4
 望廈社屋	mong6 haa6 se5 uk1
 望一望佢	mong6 jat1 mong6 keoi5
@@ -189576,7 +189530,7 @@ sort: by_weight
 望眼欲穿	mong6 ngaan5 juk6 cyun1
 望牛墩鎮	mong6 ngau4 deon1 zan3
 望天打卦	mong6 tin1 daa2 gwaa3
-望就咁望	mong6 zau6 gam3 mong6
+望就噉望	mong6 zau6 gam2 mong6
 望子成龍	mong6 zi2 sing4 lung4
 望咗佢哋	mong6 zo2 keoi5 dei6
 望住我哋	mong6 zyu6 ngo5 dei6
@@ -189944,7 +189898,6 @@ sort: by_weight
 冇計食泥	mou5 gai2 sik6 nai4
 冇噉嘅事	mou5 gam2 ge3 si6
 冇噉講過	mou5 gam2 gong2 gwo3
-冇噉好氣	mou5 gam2 hou2 hei3
 冇咁多人	mou5 gam3 do1 jan4
 冇咁快知	mou5 gam3 faai3 zi1
 冇咁嗰事	mou5 gam3 go2 si6
@@ -190992,18 +190945,17 @@ sort: by_weight
 你教佢呀	nei5 gaau3 keoi5 aa4
 你教我啦	nei5 gaau3 ngo5 laa1
 你今日做	nei5 gam1 jat6 zou6
-你噉衰㗎	nei5 gam2 ceoi1 gaa3
 你噉都得	nei5 gam2 dou1 dak1
-你噉快走	nei5 gam2 faai3 zau2
 你噉㗎咯	nei5 gam2 gaa3 lok3
 你噉樣做	nei5 gam2 joeng2 zou6
-你噉冇膽	nei5 gam2 mou5 daam2
-你噉屎㗎	nei5 gam2 si2 gaa2
 你噉話佢	nei5 gam2 waa6 keoi5
 你咁百厭	nei5 gam3 baak3 jim3
+你咁快走	nei5 gam3 faai3 zau2
 你咁撚衰	nei5 gam3 lan2 seoi1
 你咁嚤㗎	nei5 gam3 mo1 gaa2
 你咁冇膽	nei5 gam3 mou5 daam2
+你咁衰㗎	nei5 gam3 seoi1 gaa3
+你咁屎㗎	nei5 gam3 si2 gaa2
 你跟我嚟	nei5 gan1 ngo5 lai4
 你𥄫住先	nei5 gap6 zyu6 sin1
 你夠係咯	nei5 gau3 hai6 lok3
@@ -191342,7 +191294,6 @@ sort: by_weight
 牙鷹洲街	ngaa4 jing1 zau1 gaai1
 牙牙學語	ngaa4 ngaa4 hok6 jyu5
 牙屎嚟硒	ngaa4 si2 lai4 sai1
-牙痛咁聲	ngaa4 tung3 gam2 seng1
 牙痛噉聲	ngaa4 tung3 gam2 seng1
 牙尖嘴利	ngaa4 zim1 zeoi2 lei6
 雅賓利道	ngaa5 ban1 lei6 dou6
@@ -192123,7 +192074,6 @@ sort: by_weight
 匿影藏形	nik1 jing2 cong4 jing4
 溺殺女嬰	nik6 saat3 neoi5 jing1
 拈刺噉拈	nim1 ci3 gam2 nim1
-拈刺咁拈	nim1 ci3 gam3 nim1
 拈花惹草	nim1 faa1 je5 cou2
 拈輕怕重	nim1 hing1 paa3 cung5
 鯰魚效應	nim1 jyu2 haau6 jing3
@@ -192873,7 +192823,6 @@ sort: by_weight
 帕金森病	paak3 gam1 sam1 beng6
 柏金遜症	paak3 gam1 seon3 zing3
 拍薑噉拍	paak3 goeng1 gam2 paak3
-拍薑咁拍	paak3 goeng1 gam3 paak3
 帕哈里人	paak3 haa1 lei5 jan4
 拍行心口	paak3 hang4 sam1 hau2
 柏油馬路	paak3 jau4 maa5 lou6
@@ -193986,8 +193935,6 @@ sort: by_weight
 生得好睇	saang1 dak1 hou2 tai2
 生得靚仔	saang1 dak1 leng3 zai2
 生雞熟鴨	saang1 gai1 suk6 aap3
-生蝦噉跳	saang1 haa1 daam6 tiu3
-生蝦咁跳	saang1 haa1 gam2 tiu3
 生蝦噉跳	saang1 haa1 gam2 tiu3
 生人勿近	saang1 jan4 mat6 gan6
 生日蛋糕	saang1 jat6 daan6 gou1
@@ -194331,7 +194278,6 @@ sort: by_weight
 洗冤集錄	sai2 jyun1 zaap6 luk6
 使唔使啊	sai2 m4 sai2 aa3
 使唔使噉	sai2 m4 sai2 gam2
-使唔使咁	sai2 m4 sai2 gam3
 使唔使我	sai2 m4 sai2 ngo5
 使乜道歉	sai2 mat1 dou6 hip3
 使乜緊張	sai2 mat1 gan2 zoeng1
@@ -197025,7 +196971,6 @@ sort: by_weight
 食餐便飯	sik6 caan1 bin6 faan6
 食餐勁嘅	sik6 caan1 ging6 ge3
 食七噉食	sik6 cat1 gam2 sik6
-食七咁食	sik6 cat1 gam3 sik6
 食草動物	sik6 cou2 dung6 mat6
 食蟲植物	sik6 cung4 zik6 mat6
 食大茶飯	sik6 daai6 caa4 faan6
@@ -201016,7 +200961,7 @@ sort: by_weight
 運動模式	wan6 dung6 mou4 sik1
 運動相機	wan6 dung6 soeng2 gei1
 運貨馬車	wan6 fo3 maa5 ce1
-混吉咁混	wan6 gat1 gam3 wan6
+混吉噉混	wan6 gat1 gam2 wan6
 運行方式	wan6 hang4 fong1 sik1
 運行狀況	wan6 hang4 zong6 fong3
 混合毒劑	wan6 hap6 duk6 zai1
@@ -202280,7 +202225,6 @@ sort: by_weight
 執齊啲嘢	zap1 cai4 di1 je5
 執齊行李	zap1 cai4 hang4 lei5
 執達主任	zap1 daat6 zyu2 jam6
-執豆咁執	zap1 dau2 gam2 zap1
 執豆噉執	zap1 dau2 gam2 zap1
 執豆噉執	zap1 dau6 gam2 zap1
 汁都撈埋	zap1 dou1 lou1 maai4
@@ -204570,7 +204514,6 @@ sort: by_weight
 做慣做熟	zou6 gwaan3 zou6 suk6
 做鬼做馬	zou6 gwai2 zou6 maa5
 做戲噉做	zou6 hei3 gam2 zou6
-做戲咁做	zou6 hei3 gam3 zou6
 做好做醜	zou6 hou2 zou6 cau2
 做好做歹	zou6 hou2 zou6 daai2
 做又卅六	zou6 jau6 saa1 aa6 luk6
@@ -206983,7 +206926,7 @@ sort: by_weight
 答剌麻八剌	daap3 laat6 maa4 baat3 laat6
 搭十一號車	daap3 sap6 jat1 hou6 ce1
 搭通天地線	daap3 tung1 tin1 dei6 sin3
-𢴈生魚咁𢴈	daat3 saang1 jyu2 gam2 daat3
+𢴈生魚噉𢴈	daat3 saang1 jyu2 gam2 daat3
 達芬奇密碼	daat6 fan1 kei4 mat6 maa5
 達爾馬提亞	daat6 ji5 maa5 tai4 aa3
 達爾文學說	daat6 ji5 man4 hok6 syut3
@@ -207968,7 +207911,6 @@ sort: by_weight
 咁夜都唔瞓	gam3 je6 dou1 m4 fan3
 咁啱得咁橋	gam3 ngaam1 dak1 gam3 kiu2
 咁啱得咁蹺	gam3 ngaam1 dak1 gam3 kiu2
-咁就差唔多	gam3 zau6 caa1 m4 do1
 跟人口水溦	gan1 jan4 hau2 seoi2 mei1
 緊密接觸者	gan2 mat6 zip3 zuk1 ze2
 梗係可以啦	gang2 hai6 ho2 ji5 laa1
@@ -210616,7 +210558,6 @@ sort: by_weight
 唔係咁簡單	m4 hai6 gam3 gaan2 daan1
 唔係幾順利	m4 hai6 gei2 seon6 lei6
 唔係嗰種料	m4 hai6 go2 zung2 liu2
-唔係人咁品	m4 hai6 jan4 gam2 ban2
 唔係人噉品	m4 hai6 jan4 gam2 ban2
 唔係人噉味	m4 hai6 jan4 gam2 mei6
 唔係你嘅財	m4 hai6 nei5 ge3 coi4
@@ -214179,7 +214120,7 @@ sort: by_weight
 周身唔自在	zau1 san1 m4 zi6 zoi6
 洲頭咀隧道	zau1 tau4 zeoi2 seoi6 dou6
 周圍性眩暈	zau1 wai4 sing3 jyun6 wan4
-走白地咁走	zau2 baak6 dei6 gam3 zau2
+走白地噉走	zau2 baak6 dei6 gam2 zau2
 走兵遇着賊	zau2 bing1 jyu6 zoek6 caak6
 走得幾快吖	zau2 dak1 gei2 faai3 aa1
 走得幾快啊	zau2 dak1 gei2 faai3 aa3
@@ -217035,7 +216976,7 @@ sort: by_weight
 區域網路技術	keoi1 wik6 mong5 lou6 gei6 seot6
 區域市政總署	keoi1 wik6 si5 zing3 zung2 cyu5
 佢坐喺我隔籬	keoi5 co5 hai2 ngo5 gaak3 lei4
-佢雞咁腳走咗	keoi5 gai1 gam2 goek3 zau2 zo2
+佢雞噉腳走咗	keoi5 gai1 gam2 goek3 zau2 zo2
 佢咁耐都唔嚟	keoi5 gam3 noi6 dou1 m4 lai4
 佢係都唔肯去	keoi5 hai6 dou1 m4 hang2 heoi3
 拒人千里之外	keoi5 jan4 cin1 lei5 zi1 ngoi6
@@ -217326,7 +217267,7 @@ sort: by_weight
 唔記得我哋啊	m4 gei3 dak1 ngo5 dei6 aa3
 唔該晒咁多位	m4 goi1 saai3 gam3 do1 wai2
 唔係雨就係風	m4 hai6 jyu5 zau6 hai6 fung1
-唔係你想像咁	m4 hai6 nei5 soeng2 zoeng6 gam3
+唔係你想像噉	m4 hai6 nei5 soeng2 zoeng6 gam2
 唔係你就係我	m4 hai6 nei5 zau6 hai6 ngo5
 唔喫得皺眉飯	m4 hek3 dak1 zau3 mei4 faan6
 唔好阿吱阿咗	m4 hou2 aa3 zi1 aa3 zo1
@@ -219171,7 +219112,6 @@ sort: by_weight
 就自己成立咗	zau6 zi6 gei2 sing4 laap6 zo2
 這柿子澀不澀	ze2 ci2 zi2 gip3 bat1 gip3
 借聾耳陳隻耳	ze3 lung4 ji5 can2 zek3 ji5
-蔗渣咁嘅價錢	ze3 zaa1 gam2 ge3 gaa3 cin4
 蔗渣噉嘅價錢	ze3 zaa1 gam2 ge3 gaa3 cin4
 謝戈德阿維拉	ze6 gwo1 dak1 aa3 wai4 laai1
 謝爾吉耶夫鎮	ze6 ji5 gat1 je4 fu1 zan3
