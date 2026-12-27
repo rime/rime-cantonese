@@ -265,7 +265,7 @@ grammar:
   collocation_penalty: -12
   non_collocation_penalty: -12
   weak_collocation_penalty: -24
-  rear_penalty: -18
+  rear_penalty: -12
 
 __patch:
   # 用户自訂設定
